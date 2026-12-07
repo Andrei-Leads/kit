@@ -2,6 +2,11 @@
   "name": "fontaneria-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Qué te pasa",
+    "tipo": "urgencias",
+    "idea": "Índice por síntomas sin foto, oscuro + latón, barra combinada"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

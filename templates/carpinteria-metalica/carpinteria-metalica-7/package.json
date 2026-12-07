@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-7",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Forja",
+    "tipo": "proyecto",
+    "idea": "Óxido, bloques en diagonal, asistente «Encarga tu pieza»"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

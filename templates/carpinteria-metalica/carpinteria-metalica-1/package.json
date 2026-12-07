@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Medida",
+    "tipo": "proyecto",
+    "idea": "Asistente de WhatsApp paso a paso en el hero"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

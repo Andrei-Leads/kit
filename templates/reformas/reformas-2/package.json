@@ -2,6 +2,11 @@
   "name": "reformas-2",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Planifica tu reforma",
+    "tipo": "proyecto",
+    "idea": "Planificador en el hero sobre terracota, cápsula flotante"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -2,6 +2,11 @@
   "name": "reformas-5",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Tu casa",
+    "tipo": "proyecto",
+    "idea": "Vídeo con póster, estancias en arcos, cabecera transparente"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -2,6 +2,11 @@
   "name": "tienda-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Almacén",
+    "tipo": "tienda",
+    "idea": "Tienda con carrusel en el hero"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

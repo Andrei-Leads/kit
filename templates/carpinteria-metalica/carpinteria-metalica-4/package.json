@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-4",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Plano",
+    "tipo": "proyecto",
+    "idea": "Índice lateral, hoja de medición y dibujo de ventana con el scroll"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

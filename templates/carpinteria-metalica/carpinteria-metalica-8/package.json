@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-8",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Taller de siempre",
+    "tipo": "proyecto",
+    "idea": "Collage, cabecera que pasa a sólida, historia del taller"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

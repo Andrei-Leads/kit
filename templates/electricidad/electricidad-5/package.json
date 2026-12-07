@@ -2,6 +2,11 @@
   "name": "electricidad-5",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Casa al día",
+    "tipo": "urgencias",
+    "idea": "Bento con cifras, color pleno, menú a pantalla completa"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -2,6 +2,11 @@
   "name": "reformas-4",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Diario de obra",
+    "tipo": "proyecto",
+    "idea": "Cronología en mono sobre negro cálido, índice lateral, vídeo pano"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-5",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Perfil",
+    "tipo": "proyecto",
+    "idea": "Vídeo en el hero, paleta oscura, fichas con romanos"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

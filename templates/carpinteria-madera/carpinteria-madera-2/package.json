@@ -2,6 +2,11 @@
   "name": "carpinteria-madera-2",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "A medida",
+    "tipo": "proyecto",
+    "idea": "Configurador hueco → pieza → acabado en el hero"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

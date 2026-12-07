@@ -2,6 +2,11 @@
   "name": "electricidad-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Boletín",
+    "tipo": "urgencias",
+    "idea": "Contenido/SEO: trámite paso a paso y guías por servicio"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -2,6 +2,11 @@
   "name": "fontaneria-4",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Parte de trabajo",
+    "tipo": "urgencias",
+    "idea": "Albarán en papel, índice lateral, cronología con scroll"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

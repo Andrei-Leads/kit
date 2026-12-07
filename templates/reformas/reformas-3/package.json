@@ -2,6 +2,11 @@
   "name": "reformas-3",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Obra con nombre",
+    "tipo": "proyecto",
+    "idea": "Portfolio de obras numeradas con filtro, menú a pantalla completa"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

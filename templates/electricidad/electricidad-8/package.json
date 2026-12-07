@@ -2,6 +2,11 @@
   "name": "electricidad-8",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Comunidades y fincas",
+    "tipo": "urgencias",
+    "idea": "Dossier de habilitación, serif, página /comunidades"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

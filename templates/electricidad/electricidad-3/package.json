@@ -2,6 +2,11 @@
   "name": "electricidad-3",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Sin sorpresas",
+    "tipo": "urgencias",
+    "idea": "Paleta oscura, «Lo que cuesta» con tarifas, índice lateral"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

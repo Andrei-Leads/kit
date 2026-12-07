@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-2",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Exposición",
+    "tipo": "proyecto",
+    "idea": "Variante tienda: bloque «Visítanos» con «Cómo llegar», catálogo por familias"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

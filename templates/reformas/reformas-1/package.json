@@ -2,6 +2,11 @@
   "name": "reformas-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Antes y después",
+    "tipo": "proyecto",
+    "idea": "Deslizador antes/después como hero"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
