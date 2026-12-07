@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-3",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Reparaciones",
+    "tipo": "urgencias",
+    "idea": "Reparaciones con reglas de urgencias; primer template real"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

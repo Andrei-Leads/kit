@@ -2,6 +2,11 @@
   "name": "carpinteria-madera-3",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Banco de trabajo",
+    "tipo": "proyecto",
+    "idea": "Hoja de despiece en papel kraft, láminas, índice lateral"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

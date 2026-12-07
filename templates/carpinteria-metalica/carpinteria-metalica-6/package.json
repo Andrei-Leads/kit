@@ -2,6 +2,11 @@
   "name": "carpinteria-metalica-6",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Fachada nueva",
+    "tipo": "proyecto",
+    "idea": "Antes/después de fachada en el hero, verde y ámbar"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

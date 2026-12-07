@@ -2,6 +2,11 @@
   "name": "fontaneria-5",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Llegamos",
+    "tipo": "urgencias",
+    "idea": "Red de tuberías hasta cada municipio, duotono"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

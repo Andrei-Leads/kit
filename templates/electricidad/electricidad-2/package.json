@@ -2,6 +2,11 @@
   "name": "electricidad-2",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Del barrio",
+    "tipo": "urgencias",
+    "idea": "Foto a sangre, reseñas como estrella, barra combinada"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

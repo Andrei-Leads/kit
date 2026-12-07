@@ -2,6 +2,11 @@
   "name": "reformas-premium-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Estancia",
+    "tipo": "proyecto",
+    "idea": "Línea premium: vídeo en el hero, antes/después que crece"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -2,6 +2,11 @@
   "name": "carpinteria-madera-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Veta",
+    "tipo": "proyecto",
+    "idea": "Macro de veta a sangre, serif editorial, trabajos por estancia"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -1,0 +1,187 @@
+{
+  "carpinteria-madera-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 13212,
+    "altoMovil": 14530
+  },
+  "carpinteria-madera-2": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7213,
+    "altoMovil": 8142
+  },
+  "carpinteria-madera-3": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 9373,
+    "altoMovil": 14153
+  },
+  "carpinteria-madera-4": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 6511,
+    "altoMovil": 7672
+  },
+  "carpinteria-madera-5": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 9859,
+    "altoMovil": 12910
+  },
+  "carpinteria-madera-premium-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 16068,
+    "altoMovil": 17878
+  },
+  "carpinteria-metalica-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7629,
+    "altoMovil": 10939
+  },
+  "carpinteria-metalica-2": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7164,
+    "altoMovil": 8806
+  },
+  "carpinteria-metalica-3": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 4636,
+    "altoMovil": 5308
+  },
+  "carpinteria-metalica-4": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 8497,
+    "altoMovil": 9820
+  },
+  "carpinteria-metalica-5": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 9884,
+    "altoMovil": 12224
+  },
+  "carpinteria-metalica-6": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 8894,
+    "altoMovil": 13412
+  },
+  "carpinteria-metalica-7": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 9690,
+    "altoMovil": 9421
+  },
+  "carpinteria-metalica-8": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 10222,
+    "altoMovil": 12748
+  },
+  "carpinteria-metalica-premium-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 13394,
+    "altoMovil": 13649
+  },
+  "electricidad-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 5098,
+    "altoMovil": 6474
+  },
+  "electricidad-2": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 4761,
+    "altoMovil": 7372
+  },
+  "electricidad-3": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 3688,
+    "altoMovil": 5092
+  },
+  "electricidad-4": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 5422,
+    "altoMovil": 9334
+  },
+  "electricidad-5": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 5372,
+    "altoMovil": 8577
+  },
+  "electricidad-6": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 4279,
+    "altoMovil": 5755
+  },
+  "electricidad-7": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 4258,
+    "altoMovil": 7359
+  },
+  "electricidad-8": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7376,
+    "altoMovil": 9982
+  },
+  "electricidad-premium-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 10912,
+    "altoMovil": 12942
+  },
+  "fontaneria-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7267,
+    "altoMovil": 9231
+  },
+  "fontaneria-2": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7251,
+    "altoMovil": 11202
+  },
+  "fontaneria-3": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7061,
+    "altoMovil": 9009
+  },
+  "fontaneria-4": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 8455,
+    "altoMovil": 10825
+  },
+  "fontaneria-5": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 5781,
+    "altoMovil": 7032
+  },
+  "fontaneria-premium-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 13446,
+    "altoMovil": 14685
+  },
+  "reformas-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 9050,
+    "altoMovil": 11222
+  },
+  "reformas-2": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 6592,
+    "altoMovil": 8598
+  },
+  "reformas-3": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 6956,
+    "altoMovil": 8481
+  },
+  "reformas-4": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 13996,
+    "altoMovil": 14383
+  },
+  "reformas-5": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 7538,
+    "altoMovil": 10426
+  },
+  "reformas-premium-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 14430,
+    "altoMovil": 15631
+  },
+  "tienda-1": {
+    "fecha": "2026-12-07",
+    "altoEscritorio": 5712,
+    "altoMovil": 7895
+  }
+}

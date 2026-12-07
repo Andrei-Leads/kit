@@ -2,6 +2,11 @@
   "name": "carpinteria-madera-4",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Galería",
+    "tipo": "proyecto",
+    "idea": "Rejilla de piezas numeradas con filtro, collage, blanco y negro + acento"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

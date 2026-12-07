@@ -2,6 +2,11 @@
   "name": "electricidad-4",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Cuadro",
+    "tipo": "urgencias",
+    "idea": "Servicios como cuadro eléctrico en SVG, sin foto en el hero"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

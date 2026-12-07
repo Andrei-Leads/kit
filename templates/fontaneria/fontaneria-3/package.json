@@ -2,6 +2,11 @@
   "name": "fontaneria-3",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "La furgoneta",
+    "tipo": "urgencias",
+    "idea": "Foto a sangre, reseñas grandes, paleta arena"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

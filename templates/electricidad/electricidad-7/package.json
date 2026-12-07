@@ -2,6 +2,11 @@
   "name": "electricidad-7",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Mándanos una foto",
+    "tipo": "urgencias",
+    "idea": "Asistente de WhatsApp con aspecto de chat"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

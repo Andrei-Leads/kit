@@ -2,6 +2,11 @@
   "name": "carpinteria-madera-5",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Restauración",
+    "tipo": "proyecto",
+    "idea": "Antes/después en arco sobre nogal, vídeo pano"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

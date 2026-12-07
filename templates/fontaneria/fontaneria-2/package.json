@@ -2,6 +2,11 @@
   "name": "fontaneria-2",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Precio cerrado",
+    "tipo": "urgencias",
+    "idea": "Hero partido con tarifa, tarifas como estrella, bento"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -2,6 +2,11 @@
   "name": "fontaneria-premium-1",
   "version": "0.1.0",
   "private": true,
+  "galeria": {
+    "apodo": "Caudal",
+    "tipo": "proyecto",
+    "idea": "Línea premium: efectos solo con CSS (parallax, marquesina, pano que crece, cabecera inteligente)"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
