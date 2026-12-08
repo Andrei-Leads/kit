@@ -361,15 +361,14 @@
 
 /* ---------- Tablón de reseñas: notas giradas solo en escritorio y sin «reducir movimiento» ---------- */
 @media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
-  .nota {
+  /* Solo el papel gira; el texto queda recto (girar el texto lo emborronaba). */
+  .nota .nota-papel {
     rotate: -1.5deg;
   }
-  .nota:nth-child(even) {
+  .nota:nth-child(even) .nota-papel {
     rotate: 1.5deg;
   }
-  .nota-grande {
-    rotate: -0.6deg;
-  }
+  /* .nota-grande sin giro: el texto girado se ve borroso. */
 }
 .nota:nth-child(even) .chincheta {
   background: var(--color-primario);

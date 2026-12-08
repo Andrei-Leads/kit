@@ -65,11 +65,11 @@ export function ElTaller({ config, anioActual, mensaje, modo }: Props) {
         )}
 
         {listaSellos.length > 0 && (
-          <ul aria-label="Cifras del taller" className="grid grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-[clamp(12px,2vw,24px)] lg:grid-cols-[repeat(auto-fit,minmax(200px,1fr))]">
+          <ul aria-label="Cifras del taller" className="grid grid-cols-[repeat(auto-fill,minmax(140px,1fr))] gap-[clamp(12px,2vw,24px)] lg:grid-cols-[repeat(auto-fill,minmax(200px,1fr))]">
             {listaSellos.map((s, i) => (
               <li key={s.linea} className="sello">
                 <p className={cn("flex aspect-[1.15] flex-col items-center justify-center gap-1 bg-alterna p-3.5 text-center", GUIJARROS[i % 4])}>
-                  <span className="font-titulo text-cifra leading-none font-medium tracking-[-0.02em]">{s.cifra}</span>
+                  <span className="font-titulo text-cifra leading-none font-medium tracking-[-0.02em]">{s.estrella && <span aria-hidden="true" className="me-1 text-[0.7em] text-acento">★</span>}{s.cifra}</span>
                   <span className="max-w-[14ch] text-[15px] leading-[1.3] text-texto-suave">{s.linea}</span>
                 </p>
               </li>

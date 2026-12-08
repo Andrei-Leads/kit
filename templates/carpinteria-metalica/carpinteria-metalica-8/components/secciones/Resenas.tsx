@@ -31,13 +31,13 @@ export function Resenas({ resenas, valoracion, fichaGoogle, testimonio, max }: P
     <section id="resenas" aria-labelledby="titulo-resenas" className="contenedor seccion">
       <div className="mb-[clamp(32px,4vw,52px)] flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
         <div className="flex flex-col gap-3">
-          <p className="antetitulo">Reseñas</p>
+          <p className="antetitulo before:hidden"><span aria-hidden="true" className="text-base leading-none text-acento">★</span>Reseñas</p>
           <h2 id="titulo-resenas" className="h2">
             El tablón del taller
           </h2>
           {valoracion && (
             <p className="text-[17px] text-texto-suave">
-              <strong className="text-texto">{mediaVisible(valoracion.media)} de 5</strong> · {totalResenas(valoracion.total)} en Google
+              <span aria-hidden="true" className="text-acento">★</span> <strong className="text-texto">{mediaVisible(valoracion.media)} de 5</strong> · {totalResenas(valoracion.total)} en Google
             </p>
           )}
         </div>
@@ -66,14 +66,17 @@ export function Resenas({ resenas, valoracion, fichaGoogle, testimonio, max }: P
         )}
         <ul className="gap-x-[clamp(20px,3vw,32px)] lg:columns-2">
           {notas.map((r, i) => (
-            <li
-              key={`${r.autor}-${r.fecha ?? i}`}
-              data-aparecer
-              className={cn(
-                "nota relative mb-[clamp(20px,3vw,32px)] break-inside-avoid bg-superficie px-6 pt-[26px] pb-[22px] shadow-suave",
-                i % 2 ? "rounded-[28px_8px_28px_28px]" : "rounded-[28px_28px_8px_28px]",
-              )}
-            >
+            // El <li> deja 12 px arriba para que la columna no corte la chincheta. Solo el papel
+            // (fondo y sombra) va girado: el texto queda recto y nítido.
+            <li key={`${r.autor}-${r.fecha ?? i}`} data-aparecer className="nota mb-[clamp(20px,3vw,32px)] break-inside-avoid pt-3">
+              <div className="relative isolate px-6 pt-[26px] pb-[22px]">
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "nota-papel absolute inset-0 -z-10 bg-superficie shadow-suave",
+                  i % 2 ? "rounded-[28px_8px_28px_28px]" : "rounded-[28px_28px_8px_28px]",
+                )}
+              />
               <span aria-hidden="true" className="chincheta absolute -top-[7px] left-1/2 size-3.5 -translate-x-1/2 rounded-full bg-acento shadow-[0_2px_3px_rgb(42_32_25/0.3)]" />
               <p className="mb-2.5 text-base tracking-[2px] text-acento">
                 <span aria-hidden="true">{"★".repeat(Math.round(r.puntuacion)) + "☆".repeat(5 - Math.round(r.puntuacion))}</span>
@@ -88,6 +91,7 @@ export function Resenas({ resenas, valoracion, fichaGoogle, testimonio, max }: P
                   <strong className="text-[15px] font-semibold">{r.autor}</strong>
                   {r.fecha && <span className="text-sm text-texto-suave">{fechaResena(r.fecha)}</span>}
                 </span>
+              </div>
               </div>
             </li>
           ))}

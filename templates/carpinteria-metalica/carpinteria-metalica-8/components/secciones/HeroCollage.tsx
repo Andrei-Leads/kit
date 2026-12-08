@@ -87,7 +87,7 @@ export function HeroCollage({ negocio, contacto, valoracion, fotoA, fotoB, mensa
             {sello && (
               <p className="absolute top-[2%] right-0 flex aspect-square w-[116px] -rotate-[4deg] flex-col items-center justify-center rounded-[52%_48%_46%_54%/50%_54%_46%_50%] bg-superficie p-3 text-center leading-[1.05] shadow-suave outline-[1.5px] -outline-offset-[9px] outline-acento outline-dashed lg:top-[3%] lg:right-[2%] lg:w-[156px]">
                 {sello.antes && <span className="text-[13px] font-semibold tracking-[0.06em] text-texto-suave uppercase">{sello.antes}</span>}
-                <span className="font-titulo text-[30px] font-medium tracking-[-0.02em] lg:text-[42px]">{sello.cifra}</span>
+                <span className="font-titulo text-[30px] font-medium tracking-[-0.02em] lg:text-[42px]">{sello.despues && <span aria-hidden="true" className="me-0.5 text-[0.7em] text-acento">★</span>}{sello.cifra}</span>
                 {sello.despues && <span className="text-[13px] text-texto-suave">{sello.despues}</span>}
               </p>
             )}
