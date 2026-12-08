@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
+import anadidos from "./anadidos.json";
 import type { Plantilla } from "./plantillas-tipos";
 
 // La lista se saca de las carpetas templates/<nicho>/<nicho>-<n> en cada build:
@@ -16,8 +17,9 @@ const NICHOS: Record<string, string> = {
 };
 const ORDEN_NICHOS = Object.keys(NICHOS);
 
-const KIT = path.resolve(process.cwd(), "../..");
-const CAPTURAS = path.join(process.cwd(), "public/capturas");
+// turbopackIgnore: la galería solo lee templates/ al compilar; sin esto, Turbopack rastrea ~11.000 archivos.
+const KIT = path.resolve(/* turbopackIgnore: true */ process.cwd(), "../..");
+const CAPTURAS = path.join(/* turbopackIgnore: true */ process.cwd(), "public/capturas");
 
 function nichoNombre(nicho: string) {
   return NICHOS[nicho] ?? nicho.charAt(0).toUpperCase() + nicho.slice(1).replaceAll("-", " ");
@@ -63,6 +65,9 @@ export function plantillas(): Plantilla[] {
         console.warn(`[galería] ${nombre}: falta el campo «galeria» en package.json`);
       }
       const tieneCapturas = fs.existsSync(path.join(CAPTURAS, nombre, "escritorio.webp"));
+      if (!(anadidos as Record<string, string>)[nombre]) {
+        console.warn(`[galería] ${nombre}: sin fecha de alta en lib/anadidos.json. Ejecuta: pnpm --filter galeria capturas ${nombre}`);
+      }
       if (!tieneCapturas) {
         console.warn(`[galería] ${nombre}: sin capturas. Ejecuta: pnpm --filter galeria capturas ${nombre}`);
       }
@@ -79,6 +84,7 @@ export function plantillas(): Plantilla[] {
         resumen: resumenClienteReal(path.join(dir, "CLIENTE-REAL.md")),
         ruta: `templates/${nicho}/${nombre}`,
         fecha: fechas[nombre]?.fecha ?? null,
+        anadido: (anadidos as Record<string, string>)[nombre] ?? fechas[nombre]?.fecha ?? "2026-01-01",
         capturas: tieneCapturas
           ? {
               escritorio: `/capturas/${nombre}/escritorio.webp`,

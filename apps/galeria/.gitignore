@@ -40,6 +40,3 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# copia del registro (pnpm copiar-registro): la fuente es kit/registry/
-/components/base/
-/lib/utils.ts
