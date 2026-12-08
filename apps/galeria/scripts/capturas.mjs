@@ -13,6 +13,7 @@
 //   escritorio.webp (primera pantalla), movil.webp (primera pantalla, 2x),
 //   escritorio-completa.jpg y movil-completa.jpg (página entera).
 // La fecha y el alto de cada captura quedan en public/capturas/capturas.json.
+// Además, rellena lib/anadidos.json con la fecha de alta de los templates que no la tengan.
 //
 // Necesita Playwright con Chromium (las sesiones de Claude en la nube ya lo traen;
 // en local: `npx playwright install chromium` una vez).
@@ -28,6 +29,7 @@ const galeria = path.resolve(aqui, "..");
 const kit = path.resolve(galeria, "../..");
 const destino = path.join(galeria, "public/capturas");
 const registro = path.join(destino, "capturas.json");
+const archivoAnadidos = path.join(galeria, "lib/anadidos.json");
 
 // sharp viene con next: se carga desde ahí para no añadir dependencias.
 const requireDesdeNext = createRequire(createRequire(import.meta.url).resolve("next/package.json"));
@@ -53,6 +55,22 @@ for (const nicho of fs.readdirSync(path.join(kit, "templates")).sort()) {
     if (fs.existsSync(path.join(dir, "package.json"))) templates.push({ nombre, dir });
   }
 }
+
+// Fecha en que cada template entró en el kit (primer commit de su package.json).
+// Se guarda en lib/anadidos.json porque en Vercel el clon de git es superficial y
+// `git log` daría la misma fecha a todos. Solo se calcula para los que faltan.
+const anadidos = fs.existsSync(archivoAnadidos) ? JSON.parse(fs.readFileSync(archivoAnadidos, "utf8")) : {};
+for (const { nombre, dir } of templates) {
+  if (anadidos[nombre]) continue;
+  const r = spawnSync("git", ["log", "--diff-filter=A", "--format=%as", "--", path.join(dir, "package.json")], {
+    cwd: kit,
+    encoding: "utf8",
+  });
+  const fecha = r.status === 0 ? r.stdout.trim().split("\n").filter(Boolean).pop() : null;
+  // Sin commit todavía (template recién creado): hoy.
+  anadidos[nombre] = fecha || new Date().toISOString().slice(0, 10);
+}
+fs.writeFileSync(archivoAnadidos, JSON.stringify(Object.fromEntries(Object.entries(anadidos).sort()), null, 2) + "\n");
 
 const fechas = fs.existsSync(registro) ? JSON.parse(fs.readFileSync(registro, "utf8")) : {};
 const lista = templates.filter(({ nombre }) => {

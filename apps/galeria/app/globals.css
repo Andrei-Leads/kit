@@ -1,25 +1,122 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-/* Herramienta interna: paleta neutra y sobria. Mismos nombres de token que el kit. */
+/*
+ * Galería del kit (rediseño de Claude Design, 8/12/2026): árbol + previsualización.
+ * Tokens de shadcn con los valores del lienzo (piedra + azul de selección).
+ * Ningún color escrito a mano en los componentes: todo sale de aquí.
+ */
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-heading: var(--font-sans);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+/* Colores propios del diseño (estados, tipos y marcas). */
 @theme {
-  --color-fondo: #ffffff;
-  --color-superficie: #f5f5f4;
-  --color-texto: #1c1917;
-  --color-texto-suave: #57534e;
-  --color-borde: #e7e5e4;
-  --color-acento: #1e3a8a;
-  --color-sobre-acento: #ffffff;
-  --color-foco: #2563eb;
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --color-lienzo: #fafaf9;
+  --color-hueco: #e7e5e4;
+  --color-fila-hover: #e9e7e4;
+  --color-tinta-2: #292524;
+  --color-tinta-3: #44403c;
+  --color-trazo: #d6d3d1;
+  --color-trazo-fuerte: #a8a29e;
+  --color-sel: #dbeafe;
+  --color-sel-tinta: #1e3a8a;
+  --color-sel-icono: #1d4ed8;
+  --color-fijado: #dbeafe;
+  --color-fijado-tinta: #1e40af;
+  --color-vistazo: #fef3c7;
+  --color-vistazo-tinta: #92400e;
+  --color-nuevo: #dcfce7;
+  --color-nuevo-tinta: #166534;
+  --color-tipo-urgencias: #dc2626;
+  --color-tipo-proyecto: #0f766e;
+  --color-tipo-tienda: #c2410c;
+  --color-toast: #1c1917;
+  --color-toast-tinta: #fafaf9;
 }
 
-html {
-  -webkit-text-size-adjust: 100%;
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #1c1917;
+  --card: #ffffff;
+  --card-foreground: #1c1917;
+  --popover: #f5f5f4;
+  --popover-foreground: #1c1917;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f4;
+  --secondary-foreground: #1c1917;
+  --muted: #f5f5f4;
+  --muted-foreground: #57534e;
+  --accent: #e9e7e4;
+  --accent-foreground: #1c1917;
+  --destructive: #dc2626;
+  --border: #e7e5e4;
+  --input: #d6d3d1;
+  --ring: #2563eb;
+  --sidebar: #f5f5f4;
+  --sidebar-foreground: #1c1917;
+  --sidebar-border: #e7e5e4;
 }
 
-body {
-  background: var(--color-fondo);
-  color: var(--color-texto);
-  -webkit-tap-highlight-color: transparent;
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-lienzo text-foreground antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: -2px;
+  }
+}
+
+/* Fundido corto al cambiar de template; nada con movimiento reducido. */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+}
+.aparecer {
+  animation: aparecer 140ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .aparecer {
+    animation: none;
+  }
 }

@@ -17,6 +17,8 @@ export type Plantilla = {
   resumen: string | null;
   ruta: string;
   fecha: string | null;
+  /** Fecha (AAAA-MM-DD) en que el template entró en el kit: lib/anadidos.json. */
+  anadido: string;
   capturas: {
     escritorio: string;
     movil: string;
