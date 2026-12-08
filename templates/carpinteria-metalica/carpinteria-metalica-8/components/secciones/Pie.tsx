@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { BotonLlamada, direccionLinea, enlacesLegales, formatearHorario, listaRedes, telefonoVisible, type Ancla, type SiteConfig } from "@andrei-leads/core";
 
+import { MapaPie } from "@/components/secciones/MapaPie";
 import { anioActual } from "@/lib/anio";
+import { MAPA_ESTATICO } from "@/lib/mapa";
 
 type Props = {
   negocio: Pick<SiteConfig["negocio"], "nombre" | "nombreLegal" | "anioFundacion">;
-  contacto: Pick<SiteConfig["contacto"], "telefono" | "email" | "direccion" | "horario">;
+  contacto: Pick<SiteConfig["contacto"], "telefono" | "email" | "direccion" | "horario" | "coordenadas" | "fichaGoogle">;
   redes: SiteConfig["redes"];
   enlaces: readonly Ancla[];
 };
@@ -64,6 +66,7 @@ export async function Pie({ negocio, contacto, redes, enlaces }: Props) {
           </ul>
         </div>
       </div>
+      <MapaPie nombre={negocio.nombre} contacto={contacto} mapa={MAPA_ESTATICO} />
       <div className="mx-auto mt-10 flex max-w-[1180px] flex-wrap justify-between gap-x-6 gap-y-3 border-t-[1.5px] border-dashed border-borde pt-5 text-sm text-texto-suave">
         <p>
           © {anio} {negocio.nombreLegal}

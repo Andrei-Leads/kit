@@ -35,6 +35,13 @@ Todo el archivo es de «Serralleria Bosch Ribalta», un negocio inventado de Bad
 - [ ] Sin vídeo: el diseño no usa `videoHero` ni `videoPano`.
 - [ ] JPG de calidad ~82, con el lado largo ≤ 1600 px y un `alt` que describa la foto.
 
+### Mapa del pie («Dónde estamos», 8/12/2026)
+
+- Necesita `contacto.coordenadas` (las del template son FICTICIAS: centro de Badalona). Sin coordenadas, no sale.
+- Imagen fija: desde la carpeta de la web, `python3 scripts/mapa-estatico.py <lat> <lng>` (Pillow) crea `public/mapa.webp`; luego en `lib/mapa.ts` pon `MAPA_ESTATICO = "/mapa.webp"` y borra `public/ejemplo/mapa.webp`. Con `undefined`, el hueco queda en color liso con los botones.
+- «Ver mapa interactivo» carga MapLibre (mapcn en `components/ui/map.tsx`) solo al pulsarlo, con teselas de OpenFreeMap (sin cookies; recibe la IP). Por eso `/privacidad` lleva el apartado «Mapa interactivo» (solo si hay coordenadas): no lo quites.
+- El worker de maplibre va en `public/vendor/` (no se pide a unpkg). Si se sube `maplibre-gl`, copia el `.mjs` nuevo de `node_modules/maplibre-gl/dist/`.
+
 ## 3. Decisiones que tomar con el cliente o con Ysst
 
 - [ ] **Nombre largo en la cabecera:** hasta 22 caracteres, a 20 px; de 23 a 36, a 15 px en dos líneas; desde 37, a 13 px y el botón «Menú» pasa a icono (☰ con texto para lector de pantalla). *Recomendado:* el nombre comercial corto.
