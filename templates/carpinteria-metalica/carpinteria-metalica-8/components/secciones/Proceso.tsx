@@ -4,8 +4,9 @@ import type { Paso } from "@andrei-leads/core";
 type Props = { pasos: readonly Paso[] };
 
 /**
- * Proceso (encargo §6.6): un camino curvo SVG de trazos que une círculos numerados; en móvil, en
- * vertical. Sobre `alterna`, con radios grandes arriba (empalma con las garantías).
+ * Proceso (encargo §6.6): cada paso dibuja un trazo hasta el siguiente círculo. En escritorio, una
+ * curva suave que sale y llega a la altura del centro de los círculos (alterna arriba y abajo); en
+ * móvil, una línea vertical por el centro de los círculos. Ninguna sobra tras el último paso. Sobre `alterna`, con radios grandes arriba (empalma con las garantías).
  */
 export function Proceso({ pasos }: Props) {
   if (pasos.length === 0) return null;
@@ -19,18 +20,13 @@ export function Proceso({ pasos }: Props) {
           </h2>
         </div>
         <div className="relative">
-          <svg aria-hidden="true" viewBox="0 0 1000 60" preserveAspectRatio="none" className="absolute inset-x-0 top-1 hidden h-14 w-full lg:block">
-            <path d="M30 30 C 130 -15, 230 75, 330 30 S 530 -15, 630 30 S 830 75, 970 30" fill="none" stroke="var(--color-acento)" strokeWidth="2" strokeDasharray="6 8" vectorEffect="non-scaling-stroke" />
-          </svg>
-          <svg aria-hidden="true" viewBox="0 0 40 1000" preserveAspectRatio="none" className="absolute top-7 bottom-7 left-2 h-[calc(100%-56px)] w-10 lg:hidden">
-            <path d="M20 0 C 2 125, 38 250, 20 375 S 2 625, 20 750 S 38 875, 20 1000" fill="none" stroke="var(--color-acento)" strokeWidth="2" strokeDasharray="6 8" vectorEffect="non-scaling-stroke" />
-          </svg>
           <ol
             style={{ "--pasos": pasos.length } as CSSProperties}
             className="relative flex flex-col gap-7 lg:grid lg:grid-cols-[repeat(var(--pasos),minmax(0,1fr))] lg:gap-6"
           >
             {pasos.map((p, i) => (
-              <li key={p.titulo} className="flex items-start gap-[18px] lg:flex-col lg:gap-3.5">
+              <li key={p.titulo} className="relative flex items-start gap-[18px] lg:flex-col lg:gap-3.5">
+                {i < pasos.length - 1 && <Conector abajo={i % 2 === 1} />}
                 <span
                   aria-hidden="true"
                   className="flex size-14 flex-none items-center justify-center rounded-full bg-primario font-titulo text-[22px] font-medium text-sobre-primario shadow-[0_0_0_6px_var(--color-alterna)] lg:size-16 lg:text-[26px]"
@@ -50,5 +46,35 @@ export function Proceso({ pasos }: Props) {
         </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * Trazo del paso i al i+1, medido desde el propio <li>. Escritorio: círculo de 64 px y hueco de
+ * columna de 24 px (`lg:gap-6`); deja 8 px a cada lado del círculo. Móvil: círculo de 56 px y hueco
+ * de 28 px (`gap-7`); la línea va del borde inferior de un círculo al superior del siguiente.
+ */
+function Conector({ abajo }: { abajo: boolean }) {
+  return (
+    <>
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 100 64"
+        preserveAspectRatio="none"
+        className="absolute top-0 left-[72px] hidden h-16 w-[calc(100%-56px)] lg:block"
+      >
+        <path
+          d={abajo ? "M0 32 C 30 56, 70 56, 100 32" : "M0 32 C 30 8, 70 8, 100 32"}
+          fill="none"
+          stroke="var(--color-acento)"
+          strokeWidth="2"
+          strokeDasharray="6 8"
+          vectorEffect="non-scaling-stroke"
+        />
+      </svg>
+      <svg aria-hidden="true" viewBox="0 0 2 100" preserveAspectRatio="none" className="absolute top-16 -bottom-5 left-[27px] w-0.5 lg:hidden">
+        <path d="M1 0 V100" fill="none" stroke="var(--color-acento)" strokeWidth="2" strokeDasharray="6 8" vectorEffect="non-scaling-stroke" />
+      </svg>
+    </>
   );
 }
