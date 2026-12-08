@@ -19,6 +19,16 @@
   --color-sobre-primario: #ffffff;
   --color-acento: #b8653a; /* barro: solo decoración o texto ≥ 24 px */
   --color-foco: #2a2019;
+  /* Alias de shadcn para el mapa de mapcn (components/ui/map.tsx). */
+  --color-background: var(--color-superficie);
+  --color-foreground: var(--color-texto);
+  --color-muted: var(--color-alterna);
+  --color-muted-foreground: var(--color-texto-suave);
+  --color-accent: var(--color-alterna);
+  --color-popover: var(--color-superficie);
+  --color-popover-foreground: var(--color-texto);
+  --color-border: var(--color-borde);
+  --color-ring: var(--color-foco);
   /* Las variables --font-jost y --font-figtree las pone next/font en <html> (layout.tsx). */
   --font-titulo: var(--font-jost), system-ui, sans-serif;
   --font-texto: var(--font-figtree), system-ui, sans-serif;

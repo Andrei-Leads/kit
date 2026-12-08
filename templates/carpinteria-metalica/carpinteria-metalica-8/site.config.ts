@@ -25,6 +25,7 @@ export default defineSiteConfig({
       { dias: ["lunes", "martes", "miercoles", "jueves", "viernes"], abre: "15:30", cierra: "19:00" },
     ],
     urgencias24h: false,
+    coordenadas: { lat: 41.4501, lng: 2.2474 }, // FICTICIO: centro de Badalona
     fichaGoogle: "https://maps.google.com/?cid=0000000000000000408",
   },
   zonas: ["Badalona", "Barcelona", "Sant Adrià de Besòs", "Santa Coloma de Gramenet", "Montgat", "Tiana", "El Masnou", "Montcada i Reixac"],
