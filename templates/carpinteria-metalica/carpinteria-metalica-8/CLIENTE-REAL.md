@@ -37,10 +37,9 @@ Todo el archivo es de «Serralleria Bosch Ribalta», un negocio inventado de Bad
 
 ### Mapa del pie («Dónde estamos», 8/12/2026)
 
-- Necesita `contacto.coordenadas` (las del template son FICTICIAS: centro de Badalona). Sin coordenadas, no sale.
+- Mapa de Google (`<MapaGoogle />` de core 0.9.0): solo se carga al pulsar «Ver mapa»; las políticas de privacidad y cookies de core ya lo explican. Busca por `contacto.coordenadas` (las del template son FICTICIAS: centro de Badalona) o, sin ellas, por la dirección. Para quitarlo: `mapa: { google: false }` en `site.config.ts`.
 - Imagen fija: desde la carpeta de la web, `python3 scripts/mapa-estatico.py <lat> <lng>` (Pillow) crea `public/mapa.webp`; luego en `lib/mapa.ts` pon `MAPA_ESTATICO = "/mapa.webp"` y borra `public/ejemplo/mapa.webp`. Con `undefined`, el hueco queda en color liso con los botones.
-- «Ver mapa interactivo» carga MapLibre (mapcn en `components/ui/map.tsx`) solo al pulsarlo, con teselas de OpenFreeMap (sin cookies; recibe la IP). Por eso `/privacidad` lleva el apartado «Mapa interactivo» (solo si hay coordenadas): no lo quites.
-- El worker de maplibre va en `public/vendor/` (no se pide a unpkg). Si se sube `maplibre-gl`, copia el `.mjs` nuevo de `node_modules/maplibre-gl/dist/`.
+- La imagen fija es la vista previa antes del clic: no hace peticiones a terceros. Este template no lleva mapa en `/contacto`: el del pie sale en todas las páginas.
 
 ## 3. Decisiones que tomar con el cliente o con Ysst
 

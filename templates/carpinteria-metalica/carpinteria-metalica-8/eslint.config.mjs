@@ -12,10 +12,6 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
-    // Worker de maplibre-gl servido desde la web (código de terceros ya compilado).
-    "public/vendor/**",
-    // Mapa de mapcn copiado tal cual (código de terceros).
-    "components/ui/map.tsx",
   ]),
 ]);
 

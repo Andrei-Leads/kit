@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { BotonLlamada, BotonWhatsApp, formatearHorario, metadatosPagina } from "@andrei-leads/core";
+import { BotonLlamada, BotonWhatsApp, formatearHorario, metadatosPagina, MapaGoogle } from "@andrei-leads/core";
 import { ArrowUpRight, Mail, MessageCircle, Navigation, Phone } from "lucide-react";
 
 import config from "@/site.config";
@@ -157,6 +157,12 @@ export default function Page() {
       </section>
 
       <Preguntas preguntas={config.preguntas} />
+      <section aria-labelledby="h2-mapa" className="contenedor pb-[clamp(48px,6vw,96px)]">
+        <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
+          Dónde estamos
+        </h2>
+        <MapaGoogle config={config} className="aspect-[4/3] rounded-tarjeta sm:aspect-[21/9]" />
+      </section>
     </>
   );
 }

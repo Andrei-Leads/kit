@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BotonLlamada, direccionLinea, formatearHorario, listaY, metadatosPagina, telefonoVisible, urlComoLlegar } from "@andrei-leads/core";
+import { BotonLlamada, direccionLinea, formatearHorario, listaY, metadatosPagina, telefonoVisible, urlComoLlegar, MapaGoogle } from "@andrei-leads/core";
 
 import config from "@/site.config";
 import { ParejaCta } from "@/components/Botones";
@@ -95,6 +95,12 @@ export default function Page() {
         </div>
       </section>
       <div className="pb-(--espacio-seccion)" />
+      <section data-tono="claro" aria-labelledby="h2-mapa" className="contenedor bg-fondo pb-[clamp(48px,6vw,96px)]">
+        <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
+          Dónde estamos
+        </h2>
+        <MapaGoogle config={config} className="aspect-[4/3] rounded-tarjeta sm:aspect-[21/9]" />
+      </section>
     </>
   );
 }

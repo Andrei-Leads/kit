@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BotonLlamada, direccionLinea, horarioVisible, metadatosPagina, telefonoVisible, urlComoLlegar } from "@andrei-leads/core";
+import { BotonLlamada, direccionLinea, horarioVisible, metadatosPagina, telefonoVisible, urlComoLlegar, MapaGoogle } from "@andrei-leads/core";
 
 import config from "@/site.config";
 import { ParCta } from "@/components/Botones";
@@ -72,6 +72,12 @@ export default function Page() {
       <div className="pb-[clamp(48px,2.5rem+3vw,96px)]">
         <Zonas zonas={config.zonas} />
       </div>
+      <section aria-labelledby="h2-mapa" className="contenedor pb-[clamp(48px,6vw,96px)]">
+        <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
+          Dónde estamos
+        </h2>
+        <MapaGoogle config={config} className="aspect-[4/3] rounded-tarjeta sm:aspect-[21/9]" />
+      </section>
     </>
   );
 }

@@ -129,6 +129,20 @@ export function PoliticaPrivacidad({ config }: { config: SiteConfig }) {
         </>
       )}
 
+      {config.mapa.google && (
+        <>
+          <H2>Mapa de Google Maps</H2>
+          <p>
+            Para enseñarte dónde estamos, esta web puede mostrar un mapa de Google Maps, un servicio
+            de Google Ireland Limited. El mapa no se carga al abrir la página: solo si pulsas «Ver
+            mapa». En ese momento tu navegador se conecta con Google, que recibe tu dirección IP y
+            puede usar sus propias cookies según su política de privacidad
+            (policies.google.com/privacy). La base legal es tu consentimiento, que das al pulsar el
+            botón (artículo 6.1.a del RGPD). Si no lo pulsas, no se envía nada a Google.
+          </p>
+        </>
+      )}
+
       <H2>Tus derechos</H2>
       <p>
         Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación
@@ -145,10 +159,18 @@ export function PoliticaCookies({ config }: { config: SiteConfig }) {
     <Documento titulo="Política de cookies">
       <p>Una cookie es un pequeño archivo que un sitio web guarda en tu navegador.</p>
       <p>
-        Este sitio web de {config.negocio.nombre} no utiliza cookies de análisis, de publicidad
-        ni de terceros. Solo podría usar cookies técnicas imprescindibles para su funcionamiento,
+        Este sitio web de {config.negocio.nombre} no utiliza cookies de análisis ni de publicidad,
+        y no instala cookies de terceros sin que tú lo pidas. Solo podría usar cookies técnicas imprescindibles para su funcionamiento,
         que no requieren consentimiento.
       </p>
+      {config.mapa.google && (
+        <p>
+          La página puede mostrar un mapa de Google Maps. No se carga al abrir la página, sino solo
+          si pulsas «Ver mapa»: al hacerlo, aceptas que Google (Google Ireland Limited) instale sus
+          propias cookies en tu navegador según su política (policies.google.com/technologies/cookies).
+          Si no lo pulsas, Google no instala ninguna cookie.
+        </p>
+      )}
       <p>
         Si en el futuro se incorporan otras cookies, esta política se actualizará y se te pedirá
         el consentimiento antes de instalarlas.
