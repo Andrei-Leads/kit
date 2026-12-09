@@ -33,6 +33,7 @@
   --color-reticula: var(--c-reticula);
   --color-reticula-fuerte: var(--c-reticula-fuerte);
   --color-cota: var(--c-cota); /* solo líneas; las etiquetas de cota van en texto */
+  --color-estrella: #f5b800; /* estrellas de las reseñas (Ysst, 9/12/2026); el contorno de tinta da el contraste */
   --color-sobre-alterna: #eef4fb;
   --color-sobre-alterna-suave: color-mix(in oklab, var(--color-primario) 22%, #dfe7f0); /* deriva del primario (Ysst, 23/11/2026) */
   --text-h2: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);

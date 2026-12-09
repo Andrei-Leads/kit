@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { fechaResena, type Resena, type SiteConfig, type Trabajo } from "@andrei-leads/core";
 
-import { Filetes } from "@/components/Filetes";
+import { Estrella, Estrellas } from "@/components/Estrellas";
 import { textoValoracion } from "@/lib/textos";
 
 type Props = {
@@ -22,7 +22,7 @@ function porFecha(resenas: readonly Resena[]): Resena[] {
 function Firma({ r, pequena }: { r: Resena; pequena?: boolean }) {
   return (
     <figcaption className={`flex flex-wrap items-center gap-3 font-medium tracking-[0.12em] text-texto-suave uppercase ${pequena ? "mt-3 text-xs" : "mt-6 text-[13px]"}`}>
-      <Filetes puntos={r.puntuacion} ancho={pequena ? 10 : 12} />
+      <Estrellas puntuacion={r.puntuacion} tamano={pequena ? 15 : 18} />
       <span className="sr-only">Puntuación: {r.puntuacion} de 5. </span>
       {r.autor}
       {r.fecha && <> · {fechaResena(r.fecha)}</>}
@@ -33,7 +33,7 @@ function Firma({ r, pequena }: { r: Resena; pequena?: boolean }) {
 /**
  * «Lo que *cuentan*» (encargo §6.7): una reseña grande en serif cursiva (la más reciente de
  * menos de 280 caracteres) y dos pequeñas al lado (debajo en móvil), cortadas a 6 líneas con
- * «Leerla entera en Google» si pasan de 280 y hay ficha. Filetes en lugar de estrellas. Debajo,
+ * «Leerla entera en Google» si pasan de 280 y hay ficha. Estrellas finas en amarillo dorado (Ysst, 9/12/2026; el encargo pedía filetes). Debajo,
  * el `testimonio` de una obra con su enlace. Sin reseñas, la sección no existe.
  */
 export function Resenas({ resenas, valoracion, fichaGoogle, trabajos = [] }: Props) {
@@ -49,7 +49,12 @@ export function Resenas({ resenas, valoracion, fichaGoogle, trabajos = [] }: Pro
           Lo que <em>cuentan</em>
         </h2>
         <div className="flex flex-wrap items-center gap-5">
-          {valoracion && <span className="text-sm text-texto-suave">{textoValoracion(valoracion)}</span>}
+          {valoracion && (
+            <span className="inline-flex items-center gap-2 text-sm text-texto-suave">
+              <Estrella tamano={16} />
+              {textoValoracion(valoracion)}
+            </span>
+          )}
           {fichaGoogle && (
             <a href={fichaGoogle} target="_blank" rel="noopener noreferrer" className="enlace">
               Ver todas en Google

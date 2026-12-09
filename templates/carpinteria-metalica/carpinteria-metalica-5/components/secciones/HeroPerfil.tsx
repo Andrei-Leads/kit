@@ -1,6 +1,6 @@
 import { etiquetaOrigen, type Imagen, type SiteConfig, type VideoHero } from "@andrei-leads/core";
 
-import { Filetes } from "@/components/Filetes";
+import { Estrellas } from "@/components/Estrellas";
 import { Pareja, type DatosCta } from "@/components/Pareja";
 import { CLASE_ETIQUETA } from "@/components/base/Foto";
 import { MedioHero } from "@/components/base/MedioHero";
@@ -32,7 +32,7 @@ function Titular({ sector, ciudad }: { sector: string; ciudad: string }) {
 function Valoracion({ v, claro }: { v: NonNullable<SiteConfig["valoracion"]>; claro?: boolean }) {
   return (
     <p className={cn("m-0 flex min-h-6 items-center gap-3 text-sm leading-[1.3]", claro ? "text-texto-suave lg:text-texto-medio" : "text-texto-suave")}>
-      <Filetes ancho={12} className="lg:[&>span]:w-3.5" />
+      <Estrellas puntuacion={v.media} tamano={14} />
       <span>{textoValoracion(v)}</span>
     </p>
   );

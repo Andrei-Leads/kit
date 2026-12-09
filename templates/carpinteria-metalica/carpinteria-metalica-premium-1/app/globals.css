@@ -56,6 +56,8 @@
 
   --color-tinta: #1b1f22;
   --color-tinta-suave: #262b2f;
+  --color-estrella: #f2b01e; /* estrellas de las reseñas (Ysst, 9/12/2026) */
+  --color-estrella-filo: #b98100; /* filo de la estrella llena: la recorta sobre el gris claro */
   --text-pano: clamp(4rem, 2rem + 8vw, 9rem);
   --text-etiqueta: 0.75rem;
 }

@@ -32,6 +32,7 @@
   --color-calco: #dfe6f3;
   --color-sobre-calco: #1f3f8f;
   --color-papel-blanco: #ffffff; /* borde de polaroid */
+  --color-estrella: #f7c325; /* estrellas de las reseñas, amarillo de rotulador (Ysst, 9/12/2026) */
   --text-telefono: clamp(2.75rem, 1.6rem + 5.6vw, 7rem);
   --text-telefono-cta: clamp(2.25rem, 0.6rem + 8vw, 7rem); /* teléfono dentro de la hoja de calco (más estrecha) */
   --text-h1: clamp(1.75rem, 1.25rem + 2.4vw, 3.25rem); /* h1 de páginas interiores */

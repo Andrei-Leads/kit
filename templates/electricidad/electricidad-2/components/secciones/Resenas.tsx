@@ -23,7 +23,7 @@ const REJILLA = "grid grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] g
 /**
  * Una reseña (Specs §5): comillas « en primario (decorativas, con aire respecto a la primera línea), texto en
  * serif cursiva de 20 px, firma en etiqueta oblicua («Autor · mes de año»; sin fecha, solo el autor) y
- * estrellas pequeñas solo si la puntuación es < 5. Si es larga (> 280 caracteres): 6 líneas y un
+ * estrellas amarillas siempre (Ysst, 9/12/2026). Si es larga (> 280 caracteres): 6 líneas y un
  * `details/summary` «Leer más» que quita el recorte con `:has(details[open])`: funciona sin JavaScript.
  * `indice` escalona la aparición (`--i`); solo las 3 primeras se animan (`animar`).
  */
@@ -62,7 +62,7 @@ function TarjetaResena({ resena, indice, animar }: { resena: Resena; indice: num
         <span className="etiqueta-oblicua ml-[3px] py-[3px] text-base font-semibold [--etiqueta-fondo:var(--color-piedra-2)]">
           {firmaResena(resena)}
         </span>
-        {resena.puntuacion < 5 && <Estrellas valor={resena.puntuacion} tamano={16} />}
+        <Estrellas valor={resena.puntuacion} tamano={18} />
       </figcaption>
     </figure>
   );

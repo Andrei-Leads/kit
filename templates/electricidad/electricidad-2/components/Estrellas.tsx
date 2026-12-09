@@ -22,9 +22,10 @@ function Fila({ tamano, hueco, llenas }: { tamano: number; hueco: number; llenas
             points={PUNTOS}
             strokeLinejoin="round"
             strokeWidth={1.5}
-            // Llenas: primario. Vacías: relleno claro y contorno de tinta suave (≥ 3:1 sobre piedra y blanco).
-            fill={llenas ? "var(--color-primario)" : "var(--color-linea-suave)"}
-            stroke={llenas ? "var(--color-primario)" : "var(--color-tinta-suave)"}
+            // Llenas: amarillo con filo ámbar (Ysst, 9/12/2026: antes en primario). Vacías: relleno claro y
+            // contorno de tinta suave (≥ 3:1 sobre piedra y blanco).
+            fill={llenas ? "var(--color-estrella)" : "var(--color-linea-suave)"}
+            stroke={llenas ? "var(--color-estrella-filo)" : "var(--color-tinta-suave)"}
           />
         </svg>
       ))}
