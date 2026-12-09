@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { BotonLlamada, BotonWhatsApp, metadatosPagina, MapaGoogle } from "@andrei-leads/core";
-import { Mail, MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, metadatosPagina, MapaGoogle, LogoWhatsApp } from "@andrei-leads/core";
+import { Mail, Phone } from "lucide-react";
 
 import { Migas } from "@/components/Migas";
 import { AsistenteCompacto } from "@/components/secciones/AsistenteCompacto";
@@ -36,7 +36,7 @@ export default function Page() {
                   mensaje={mensajeGeneral(contacto)}
                   className={buttonVariants({ variant: "whatsappSecundario" })}
                 >
-                  <MessageCircle aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
+                  <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
                   Pregúntanos por WhatsApp
                 </BotonWhatsApp>
               )}

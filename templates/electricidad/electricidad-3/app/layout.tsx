@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Fira_Sans } from "next/font/google";
-import { Analitica, crearMetadatos, DatosEstructurados } from "@andrei-leads/core";
+import { Analitica, crearMetadatos, DatosEstructurados, AvisoCookies } from "@andrei-leads/core";
 import "./globals.css";
 import config from "@/site.config";
 import { menu } from "@/lib/navegacion";
@@ -43,6 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="font-sans">
         <DatosEstructurados config={config} />
         <Analitica config={config} />
+        <AvisoCookies config={config} />
         <Animaciones />
         {/*
           Envoltorio de página: columna a pantalla completa (el pie queda al final) con `overflow-x: clip`.

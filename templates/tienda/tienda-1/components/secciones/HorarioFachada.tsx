@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp, formatearHorario, type Imagen, type SiteConfig } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, formatearHorario, type Imagen, type SiteConfig, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { Foto } from "@/components/Foto";
 import { buttonVariants } from "@/components/ui/button";
@@ -30,7 +30,7 @@ export function CajaHorario({ contacto, conBoton = true, className }: { contacto
         <div className="mt-7">
           {contacto.whatsapp ? (
             <BotonWhatsApp numero={contacto.whatsapp} mensaje={mensajeGeneral(contacto)} className={buttonVariants({ variant: "blanco" })}>
-              <MessageCircle aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
+              <LogoWhatsApp aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
               Escríbenos por WhatsApp
             </BotonWhatsApp>
           ) : (

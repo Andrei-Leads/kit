@@ -202,7 +202,7 @@ REQUISITOS (todos obligatorios)
   servidor que lo envuelve y se pasan como prop `ReactNode` (`llamada={<BotonLlamada …/>}`). Los tipos
   sí se importan, con `import type`. Única excepción: el `BotonWhatsApp` del asistente (mensaje que
   cambia con los toques); con core ≥ 0.5.1 ya no arrastra zod.
-- Ubicación: dirección en texto + enlace «Cómo llegar» a Google Maps + `<MapaGoogle config={config} />` de core en `/contacto` (sección «Dónde estamos»; obligatorio desde core 0.9.0, decisión de Ysst del 9/12/2026). Nunca otro iframe de mapa ni cargarlo sin el clic.
+- Ubicación: dirección en texto + enlace «Cómo llegar» a Google Maps + `<MapaGoogle config={config} />` de core en `/contacto` (sección «Dónde estamos»; obligatorio desde core 0.9.0, decisión de Ysst del 9/12/2026) y `<AvisoCookies>` en el layout. Nunca otro iframe de mapa ni cargarlo sin consentimiento.
 - Horario siempre con formatearHorario(config.contacto.horario); fila de urgencias solo si urgencias24h.
 - SEO de core: `metadata = crearMetadatos(config)` y <DatosEstructurados config={config} /> en el
   layout; app/sitemap.ts (crearSitemap) y app/robots.ts (crearRobots); generateMetadata con
@@ -234,8 +234,10 @@ REQUISITOS (todos obligatorios)
   el diseño aguanta cualquier primario medio u oscuro con texto blanco.
 - Tipografías con next/font (máx. 2). Nada de Google Fonts en runtime, iframes, scripts de terceros,
   analítica de terceros (la única es `<Analitica>` de core) ni formularios.
-- Mapa: `<MapaGoogle config={config} />` de core en /contacto (sección «Dónde estamos»). Es el único
-  iframe permitido y lo monta core solo tras el clic; no escribas otro.
+- Mapa: `<MapaGoogle config={config} />` de core en /contacto (sección «Dónde estamos») y
+  `<AvisoCookies config={config} />` en el layout, después de `<Analitica>`. Es el único iframe
+  permitido y core lo monta solo con consentimiento; no escribas otro.
+- WhatsApp: todo botón de WhatsApp lleva `<LogoWhatsApp />` de core (logotipo oficial), no un bocadillo.
 - cacheComponents: generateStaticParams nunca devuelve [] (sin datos: [{ slug: "_" }] que hace
   notFound()); nada de new Date() en el render (el año sale de lib/anio.ts).
 - `export const ensureStatic = "navigation"` en app/servicios/[slug]/page.tsx y

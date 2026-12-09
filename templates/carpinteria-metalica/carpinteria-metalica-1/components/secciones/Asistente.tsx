@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { BotonWhatsApp } from "@andrei-leads/core";
-import { ChevronLeft, MessageCircle } from "lucide-react";
+import { BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { ChevronLeft } from "lucide-react";
 
 import { Card } from "@/components/ui/card";
 import { buttonVariants } from "@/components/ui/button";
@@ -171,7 +171,7 @@ export function Asistente({ servicios, numero, mensajeDirecto, servicioFijo }: P
               mensaje={mensajeDirecto}
               className={buttonVariants({ variant: "whatsappDirecto" })}
             >
-              <MessageCircle aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
+              <LogoWhatsApp aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
               <span>Prefiero escribir directamente</span>
             </BotonWhatsApp>
           </div>

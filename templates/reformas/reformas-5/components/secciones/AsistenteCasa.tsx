@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 // Única importación de valores de core en cliente: con core ≥ 0.5.1 (`sideEffects`) solo
 // se lleva estos botones, sin zod ni el contrato.
-import { BotonLlamada, BotonWhatsApp } from "@andrei-leads/core";
+import { BotonLlamada, BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
 // clsx y no cn(): cn arrastra tailwind-merge (~9 KB gzip) al navegador.
 import { clsx } from "clsx";
 
@@ -114,9 +114,7 @@ export function AsistenteCasa({ servicios, numero, telefono }: Props) {
             <p className="m-0 rounded-[24px_24px_24px_6px] bg-primario-suave px-[22px] py-5 text-lg leading-normal">{mensaje}</p>
             <div className="flex flex-wrap items-center gap-3">
               <BotonWhatsApp numero={numero} mensaje={mensaje} className={PRINCIPAL}>
-                <svg width={22} height={22} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-                </svg>
+                <LogoWhatsApp size={22} className="flex-none" />
                 Enviar por WhatsApp
               </BotonWhatsApp>
               <BotonLlamada telefono={telefono} className={SECUNDARIO}>

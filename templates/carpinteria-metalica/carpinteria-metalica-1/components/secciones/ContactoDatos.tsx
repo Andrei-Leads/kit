@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp, formatearHorario, type SiteConfig } from "@andrei-leads/core";
-import { ExternalLink, Mail, MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, formatearHorario, type SiteConfig, LogoWhatsApp } from "@andrei-leads/core";
+import { ExternalLink, Mail, Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { direccionLinea, enlaceMaps, telefonoVisible } from "@/lib/formato";
@@ -26,7 +26,7 @@ export function ContactoDatos({ contacto }: Props) {
               mensaje={mensajeGeneral(contacto)}
               className={buttonVariants({ variant: "whatsappDirecto" })}
             >
-              <MessageCircle aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
+              <LogoWhatsApp aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
               <span>Prefiero escribir directamente</span>
             </BotonWhatsApp>
           )}

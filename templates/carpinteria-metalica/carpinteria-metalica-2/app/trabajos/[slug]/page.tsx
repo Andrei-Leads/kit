@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BotonLlamada, BotonWhatsApp, metadatosTrabajo } from "@andrei-leads/core";
-import { ArrowRight, MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, metadatosTrabajo, LogoWhatsApp } from "@andrei-leads/core";
+import { ArrowRight, Phone } from "lucide-react";
 
 import { Migas } from "@/components/Migas";
 import { CtaFinal } from "@/components/secciones/CtaFinal";
@@ -97,7 +97,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 mensaje={mensajeTrabajo(trabajo)}
                 className={buttonVariants({ variant: "whatsappSecundario" })}
               >
-                <MessageCircle aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
+                <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
                 Quiero algo parecido
               </BotonWhatsApp>
             ) : (

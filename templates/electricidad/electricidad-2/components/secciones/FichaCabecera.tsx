@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp, mensajeServicio, precioDesde, type Servicio, telefonoVisible } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, mensajeServicio, precioDesde, type Servicio, telefonoVisible, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { Foto } from "@/components/Foto";
 import { IconoServicio } from "@/components/IconoServicio";
@@ -72,7 +72,7 @@ export function FichaCabecera({ servicio, contacto }: Props) {
                 mensaje={mensajeServicio(servicio)}
                 className={cn(buttonVariants({ variant: "whatsappLinea" }), "w-full")}
               >
-                <MessageCircle aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
+                <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
                 <span>{etiquetaWhatsappServicio(servicio)}</span>
               </BotonWhatsApp>
             )}

@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { BotonLlamada, BotonWhatsApp, telefonoVisible } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, telefonoVisible, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { llamadaCta, llamadaHero, whatsappCta, whatsappFoto, whatsappPagina } from "@/lib/botones";
 import type { Confianza, DatosCta } from "@/lib/textos";
@@ -80,7 +80,7 @@ export function Pareja({ cta, variante = "pagina", textoWhatsapp = "Envíanos un
         </BotonLlamada>
         {cta.whatsapp && (
           <BotonWhatsApp numero={cta.whatsapp} mensaje={cta.mensaje} className={claseWa}>
-            <MessageCircle aria-hidden="true" strokeWidth={2.2} className="size-[22px] flex-none" />
+            <LogoWhatsApp aria-hidden="true" strokeWidth={2.2} className="size-[22px] flex-none" />
             {textoWhatsapp}
           </BotonWhatsApp>
         )}

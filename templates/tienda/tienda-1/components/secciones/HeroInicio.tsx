@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { BotonLlamada, BotonWhatsApp, type Imagen, type SiteConfig } from "@andrei-leads/core";
-import { ArrowRight, Camera, Mail, MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, type Imagen, type SiteConfig, LogoWhatsApp } from "@andrei-leads/core";
+import { ArrowRight, Camera, Mail, Phone } from "lucide-react";
 
 import { SeparadorDoble } from "@/components/Decorados";
 import { Foto } from "@/components/Foto";
@@ -94,7 +94,7 @@ export function HeroInicio({ negocio, contacto, imagenes }: Props) {
       mensaje={mensajeGeneral(contacto)}
       className={buttonVariants({ variant: "principalGrande" })}
     >
-      <MessageCircle aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
+      <LogoWhatsApp aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
       Escríbenos por WhatsApp
     </BotonWhatsApp>
   ) : (

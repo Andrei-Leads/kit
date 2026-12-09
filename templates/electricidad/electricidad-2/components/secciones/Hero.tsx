@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp, mediaVisible, mensajeGeneral, type SiteConfig, telefonoVisible } from "@andrei-leads/core";
-import { MessageCircle, Phone, Star } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, mediaVisible, mensajeGeneral, type SiteConfig, telefonoVisible, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone, Star } from "lucide-react";
 
 import { Foto } from "@/components/Foto";
 import { buttonVariants } from "@/components/ui/button";
@@ -86,7 +86,7 @@ export function Hero({ negocio, contacto, valoracion, imagen, siguiente }: Props
                 mensaje={mensajeGeneral(contacto)}
                 className={buttonVariants({ variant: "whatsappFotoHero" })}
               >
-                <MessageCircle aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
+                <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
                 <span>{textos.fotoAveria}</span>
               </BotonWhatsApp>
             )}

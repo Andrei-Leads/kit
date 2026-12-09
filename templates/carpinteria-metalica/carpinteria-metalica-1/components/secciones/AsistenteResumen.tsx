@@ -1,5 +1,5 @@
-import { BotonWhatsApp } from "@andrei-leads/core";
-import { MessageCircle, Ruler } from "lucide-react";
+import { BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { Ruler } from "lucide-react";
 
 import { Cota } from "@/components/Cota";
 import { buttonVariants } from "@/components/ui/button";
@@ -62,7 +62,7 @@ export function AsistenteResumen({ filas, numero, mensaje, activo, tituloRef }: 
         mensaje={mensaje}
         className={buttonVariants({ variant: "whatsappAsistente" })}
       >
-        <MessageCircle aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
+        <LogoWhatsApp aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
         <span>Pedir presupuesto por WhatsApp</span>
       </BotonWhatsApp>
       {/* Consejo destacado: es lo que más ahorra al taller. */}

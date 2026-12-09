@@ -1,6 +1,6 @@
 import type { LineaHorario, SiteConfig } from "@andrei-leads/core";
-import { BotonLlamada, BotonWhatsApp } from "@andrei-leads/core";
-import { Clock, MessageCircle, Truck } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { Clock, Truck } from "lucide-react";
 
 import { ContenidoLlamada } from "@/components/ContenidoLlamada";
 import { buttonVariants } from "@/components/ui/button";
@@ -112,7 +112,7 @@ export function Hero({
               mensaje={mensajeWhatsapp}
               className={buttonVariants({ variant: "whatsappHero" })}
             >
-              <MessageCircle aria-hidden="true" className="size-5" />
+              <LogoWhatsApp aria-hidden="true" className="size-5" />
               <span>Envíanos una foto del daño</span>
             </BotonWhatsApp>
           )}

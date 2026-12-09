@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Newsreader, Schibsted_Grotesk } from "next/font/google";
-import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca, formatearHorario } from "@andrei-leads/core";
+import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca, formatearHorario, AvisoCookies } from "@andrei-leads/core";
 
 import "./globals.css";
 import config from "@/site.config";
@@ -35,6 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-dvh pb-[calc(64px+env(safe-area-inset-bottom))] lg:pb-0">
         <DatosEstructurados config={config} />
         <Analitica config={config} />
+        <AvisoCookies config={config} />
         <a href="#contenido" className="fixed top-3 left-3 z-50 -translate-y-[200%] bg-superficie px-5 py-3 font-medium text-texto focus-visible:translate-y-0">
           Saltar al contenido
         </a>

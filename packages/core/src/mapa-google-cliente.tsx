@@ -1,11 +1,14 @@
 "use client";
 
 /*
- * Parte de cliente de <MapaGoogle />: el recuadro con el botón y, tras el
- * clic, el iframe. Solo recibe textos, URL y la vista previa (ya renderizada
- * en el servidor).
+ * Parte de cliente de <MapaGoogle />: el iframe si el visitante aceptó las
+ * cookies (en el aviso o con «Ver mapa»); si no, el recuadro con el botón.
+ * Pulsar «Ver mapa» también guarda el consentimiento. Solo recibe textos, URL
+ * y la vista previa (ya renderizada en el servidor).
  */
-import { useState, type ReactNode } from "react";
+import { type ReactNode } from "react";
+
+import { guardarConsentimiento, useConsentimiento } from "./consentimiento-cliente";
 
 type Props = {
   src: string;
@@ -50,7 +53,8 @@ function Chincheta({ className }: { className: string }) {
 }
 
 export function MapaGoogleCliente({ src, abrir, titulo, direccion, className, classNameBoton, textoBoton, idioma, children }: Props) {
-  const [cargado, setCargado] = useState(false);
+  // Con las cookies aceptadas (aviso o «Ver mapa» en cualquier visita), el mapa se carga solo.
+  const cargado = useConsentimiento() === true;
   const t = TEXTOS[idioma];
   const textoDelBoton = textoBoton ?? t.boton;
   const recuadro = `relative w-full overflow-hidden ${className ?? "aspect-[4/3] rounded-xl sm:aspect-video"}`;
@@ -70,7 +74,7 @@ export function MapaGoogleCliente({ src, abrir, titulo, direccion, className, cl
   }
 
   const boton = (
-    <button type="button" onClick={() => setCargado(true)} className={classNameBoton ?? BOTON}>
+    <button type="button" onClick={() => guardarConsentimiento(true)} className={classNameBoton ?? BOTON}>
       <Chincheta className="size-4" />
       {textoDelBoton}
     </button>

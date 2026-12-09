@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 // Excepción permitida (docs/nuevo-template.md §6.2): el botón final cambia con los toques.
 // Con core ≥ 0.5.1 (`sideEffects`) solo trae ese módulo.
-import { BotonWhatsApp } from "@andrei-leads/core";
+import { BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
 // clsx y no cn(): cn arrastra tailwind-merge (~9 KB gzip) al navegador.
 import { clsx } from "clsx";
 
@@ -203,9 +203,7 @@ export function Configurador({ servicios, nombre, whatsapp, llamada, pieFotos }:
               {mensaje}
             </p>
             <BotonWhatsApp numero={whatsapp} mensaje={mensaje} className="boton boton-grande boton-guijarro">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-              </svg>
+              <LogoWhatsApp size={21} className="flex-none" />
               {nombre.length <= 24 ? `Enviar a ${nombre}` : "Enviar por WhatsApp"}
             </BotonWhatsApp>
             {llamada}

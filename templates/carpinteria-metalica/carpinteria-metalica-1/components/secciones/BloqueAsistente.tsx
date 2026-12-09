@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp, type SiteConfig } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, type SiteConfig, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { telefonoVisible } from "@/lib/formato";
@@ -44,7 +44,7 @@ export function BloqueAsistente({ servicios, contacto, servicioFijo, respaldo, c
             mensaje={mensajeGeneral(contacto)}
             className={cn(buttonVariants({ variant: "whatsappDirecto" }), "w-auto flex-[1_1_220px]")}
           >
-            <MessageCircle aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
+            <LogoWhatsApp aria-hidden="true" strokeWidth={1.5} className="size-5 flex-none" />
             <span>Prefiero escribir directamente</span>
           </BotonWhatsApp>
           <BotonLlamada

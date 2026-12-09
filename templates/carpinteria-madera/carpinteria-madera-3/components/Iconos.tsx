@@ -1,3 +1,5 @@
+import { LogoWhatsApp } from "@andrei-leads/core";
+
 /** Iconos de línea del diseño (SVG en línea, decorativos: el nombre accesible es el texto del botón). */
 function Icono({ d, className }: { d: string; className?: string }) {
   return (
@@ -19,8 +21,9 @@ function Icono({ d, className }: { d: string; className?: string }) {
   );
 }
 
+/** Logotipo oficial de WhatsApp (core). */
 export function IconoWhatsApp({ className }: { className?: string }) {
-  return <Icono className={className} d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />;
+  return <LogoWhatsApp className={className ?? "size-5 flex-none"} />;
 }
 
 export function IconoTelefono({ className }: { className?: string }) {

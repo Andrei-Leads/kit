@@ -1,5 +1,6 @@
 export { BotonLlamada } from "./boton-llamada";
 export { BotonWhatsApp } from "./boton-whatsapp";
+export { LogoWhatsApp, RUTA_LOGO_WHATSAPP } from "./logo-whatsapp";
 export { defineSiteConfig, siteConfigSchema, crearSlug } from "./site-config";
 export type {
   SiteConfig,
@@ -35,6 +36,8 @@ export { formatearHorario } from "./horario";
 export type { Dia, FranjaHorario, LineaHorario } from "./horario";
 export { Analitica } from "./analitica";
 export { MapaGoogle, urlMapaGoogle, urlAbrirGoogleMaps } from "./mapa-google";
+export { AvisoCookies } from "./aviso-cookies";
+export { PreferenciasCookies } from "./aviso-cookies-cliente";
 export {
   telefonoVisible,
   listaY,

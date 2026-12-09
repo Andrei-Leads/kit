@@ -67,7 +67,7 @@ export default function Page() {
           </div>
         )}
       </div>
-      <section aria-labelledby="h2-mapa" className="col-span-full mt-[clamp(32px,5vw,64px)] w-full basis-full">
+      <section aria-labelledby="h2-mapa" className="mt-[clamp(32px,5vw,64px)] pb-[clamp(56px,7vw,96px)]">
         <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
           Dónde estamos
         </h2>

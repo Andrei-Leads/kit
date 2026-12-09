@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { BotonLlamada, BotonWhatsApp, telefonoVisible, type Imagen } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, telefonoVisible, type Imagen, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { ID_MENU } from "@/components/secciones/MenuPantalla";
 import { Nombre } from "@/components/secciones/Nombre";
@@ -38,7 +38,7 @@ export function Cabecera({ nombre, logo, telefono, whatsapp, mensaje, urgencias2
           </BotonLlamada>
           {whatsapp && (
             <BotonWhatsApp numero={whatsapp} mensaje={mensaje} className={whatsappCabecera}>
-              <MessageCircle aria-hidden="true" strokeWidth={2.2} className="size-[18px] flex-none" />
+              <LogoWhatsApp aria-hidden="true" strokeWidth={2.2} className="size-[18px] flex-none" />
               Escribir por WhatsApp
             </BotonWhatsApp>
           )}

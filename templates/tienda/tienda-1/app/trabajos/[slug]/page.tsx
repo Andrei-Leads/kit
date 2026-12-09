@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BotonLlamada, BotonWhatsApp, metadatosTrabajo } from "@andrei-leads/core";
-import { ArrowRight, MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, metadatosTrabajo, LogoWhatsApp } from "@andrei-leads/core";
+import { ArrowRight, Phone } from "lucide-react";
 
 import config from "@/site.config";
 import { Foto } from "@/components/Foto";
@@ -83,7 +83,7 @@ export default async function Page({ params }: PageProps<"/trabajos/[slug]">) {
             <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               {contacto.whatsapp ? (
                 <BotonWhatsApp numero={contacto.whatsapp} mensaje={mensajeTrabajo(trabajo)} className={buttonVariants({ variant: "principalGrande" })}>
-                  <MessageCircle aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
+                  <LogoWhatsApp aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
                   Pregúntanos por WhatsApp
                 </BotonWhatsApp>
               ) : (

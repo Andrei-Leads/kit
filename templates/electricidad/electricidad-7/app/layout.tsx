@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Nunito } from "next/font/google";
-import { Analitica, crearMetadatos, DatosEstructurados } from "@andrei-leads/core";
+import { Analitica, crearMetadatos, DatosEstructurados, AvisoCookies } from "@andrei-leads/core";
 
 import "./globals.css";
 import config from "@/site.config";
@@ -28,6 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-dvh flex-col pb-[calc(72px+env(safe-area-inset-bottom))] lg:pb-0">
         <DatosEstructurados config={config} />
         <Analitica config={config} />
+        <AvisoCookies config={config} />
         <a
           href="#contenido"
           className="sr-only z-50 rounded-boton bg-texto px-5 py-3 font-extrabold text-fondo focus:not-sr-only focus:fixed focus:top-3 focus:left-3"

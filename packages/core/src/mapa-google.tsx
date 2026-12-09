@@ -1,12 +1,12 @@
 /*
- * Mapa de Google Maps con carga al pulsar (desde 0.9.0).
+ * Mapa de Google Maps (desde 0.9.0).
  *
  * El iframe de Google (`google.com/maps?…&output=embed`, sin clave de API)
- * pone cookies de Google, así que no se carga solo: primero se ve un recuadro
- * con la dirección y el botón «Ver mapa». Al pulsarlo, el visitante acepta
- * cargar Google Maps y se monta el iframe. Así la política de cookies sigue
- * siendo verdad sin banner. Sin JavaScript, queda el enlace «Abrir en Google
- * Maps» (una navegación normal, sin iframe).
+ * pone cookies de Google, así que necesita consentimiento: con las cookies
+ * aceptadas en <AvisoCookies /> se carga solo; sin decidir o rechazadas, se ve
+ * un recuadro con la dirección y el botón «Ver mapa» (pulsarlo también es
+ * aceptar). Sin JavaScript, queda el enlace «Abrir en Google Maps» (una
+ * navegación normal, sin iframe).
  *
  * Componente de servidor: calcula las URL y solo pasa textos a la parte de
  * cliente (no `config` entero). Con `mapa.google: false`, no pinta nada.
