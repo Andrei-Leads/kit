@@ -13,6 +13,8 @@
   --color-tinta-suave: #57534e; /* texto secundario y bordes de controles (≥ 3:1) */
   --color-linea: #d6d3d1; /* separadores; texto del pie sobre tinta */
   --color-linea-suave: #e7e5e4; /* borde de cabecera, filas del menú y tarjetas sobre piedra-2 */
+  --color-estrella: #f5b400; /* estrellas de las reseñas (Ysst, 9/12/2026) */
+  --color-estrella-filo: #b47c00; /* filo de la estrella llena: la recorta sobre piedra y blanco */
   --color-foco: #1c1917; /* sobre foto o tinta: utilidades sobre-foto / sobre-tinta (blanco) */
 
   /* Las variables --font-source-* las pone next/font en <html> (layout.tsx). */

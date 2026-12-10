@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Resena, SiteConfig } from "@andrei-leads/core";
 
+import { Estrella, Estrellas } from "@/components/Estrellas";
 import { fechaParte, valoracionParte } from "@/lib/formato";
 
 import { Encabezado } from "./Encabezado";
@@ -19,7 +20,8 @@ function recientes(resenas: readonly Resena[]): Resena[] {
 
 /**
  * Resenas (encargo §6.6): «notas en el reverso del parte». Texto entero en la fuente de texto, autor y
- * fecha en mono («12/11/2026»), estrellas como cinco casillas rellenas en --color-primario. Dos columnas
+ * fecha en mono («12/11/2026»), estrellas amarillas marcadas a mano
+ * (Ysst, 9/12/2026; el encargo pedía casillas). Dos columnas
  * en escritorio. «Ver todas en Google» solo con `fichaGoogle`. Sin reseñas, no existe.
  */
 export function Resenas({ resenas, valoracion, fichaGoogle, n, children }: Props) {
@@ -34,18 +36,17 @@ export function Resenas({ resenas, valoracion, fichaGoogle, n, children }: Props
         {valoracion && (
           <div className="border border-texto bg-superficie px-3 py-2">
             <div className="rotulo text-[0.6875rem]">Valoración en Google</div>
-            <div className="font-titulo text-lg font-bold">{valoracionParte(valoracion)}</div>
+            <div className="flex items-center gap-1.5 font-titulo text-lg font-bold">
+              <Estrella tamano={20} />
+              {valoracionParte(valoracion)}
+            </div>
           </div>
         )}
       </div>
       <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,320px),1fr))] gap-x-8 gap-y-7">
         {recientes(resenas).map((r) => (
           <figure key={r.autor + r.texto.slice(0, 20)} className="flex flex-col gap-2.5 border-t border-texto pt-3" data-aparecer>
-            <div role="img" aria-label={`${r.puntuacion} de 5`} className="flex gap-[3px]">
-              {[1, 2, 3, 4, 5].map((k) => (
-                <span key={k} className={`size-3 border border-primario ${k <= r.puntuacion ? "bg-primario" : ""}`} />
-              ))}
-            </div>
+            <Estrellas puntuacion={r.puntuacion} />
             <blockquote className="text-[1.0625rem] leading-relaxed text-pretty">{r.texto}</blockquote>
             <figcaption className="flex flex-wrap gap-x-2.5 gap-y-1 font-titulo text-[0.8125rem] text-acento">
               <span className="font-bold">{r.autor}</span>

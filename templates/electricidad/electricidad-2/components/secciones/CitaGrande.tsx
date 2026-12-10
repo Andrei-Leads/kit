@@ -16,7 +16,7 @@ type Props = {
  * Cita grande de cierre de la ficha (mockup 2b/2i, Specs): corte + banda piedra-2 con comillas « de 120 px
  * en primario (caja de 56 px y `pt-9` en la cita, como `TrabajoCita`: el glifo no pisa la primera línea), la reseña en serif cursiva de 30 px (hasta 30 caracteres de ancho; si es larga, de 24 px:
  * no se recorta) y la firma en etiqueta oblicua blanca («Autor · mes de año»; sin fecha, solo el autor;
- * estrellas solo si la puntuación es < 5). El corte de salida lo dibuja el CTA siguiente. La página
+ * estrellas amarillas siempre). El corte de salida lo dibuja el CTA siguiente. La página
  * solo la llama con al menos 1 reseña.
  */
 export function CitaGrande({ resena, desde = "piedra" }: Props) {
@@ -44,7 +44,7 @@ export function CitaGrande({ resena, desde = "piedra" }: Props) {
             <span className="etiqueta-oblicua ml-[3px] py-[3px] text-base font-semibold [--etiqueta-fondo:#ffffff]">
               {firmaResena(resena)}
             </span>
-            {resena.puntuacion < 5 && <Estrellas valor={resena.puntuacion} tamano={16} />}
+            <Estrellas valor={resena.puntuacion} tamano={18} />
           </figcaption>
         </figure>
       </div>

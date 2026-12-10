@@ -1,6 +1,7 @@
 import { mediaVisible, type SiteConfig } from "@andrei-leads/core";
 
 import { Pareja } from "@/components/Botones";
+import { Estrella, Estrellas } from "@/components/Estrellas";
 import { Antetitulo, EnlaceFlecha, Senal, Titular } from "@/components/Titular";
 import { fechaCorta, type DatosCta } from "@/lib/textos";
 
@@ -14,7 +15,7 @@ type Props = Pick<SiteConfig, "resenas" | "valoracion"> & {
 /**
  * Reseñas (encargo §6.8): 3–6 recientes. La primera en Schibsted a 32 px con
  * comillas tipográficas; el resto en columnas a 18 px; autor y fecha en
- * mayúsculas de 12 px. «Ver todas en Google» con `fichaGoogle`. Sin reseñas, no
+ * mayúsculas de 12 px. Cada una con sus estrellas amarillas encendidas (Ysst, 9/12/2026). «Ver todas en Google» con `fichaGoogle`. Sin reseñas, no
  * se pinta.
  */
 export function Resenas({ resenas, valoracion, fichaGoogle, cta, corta }: Props) {
@@ -39,7 +40,8 @@ export function Resenas({ resenas, valoracion, fichaGoogle, cta, corta }: Props)
             />
           </div>
           {valoracion && (
-            <p className="m-0 flex items-baseline gap-3">
+            <p className="m-0 flex items-center gap-3">
+              <Estrella tamano={32} />
               <span className="font-texto text-[clamp(2.5rem,2rem+1.5vw,3.5rem)] leading-none font-extralight tabular-nums">{mediaVisible(valoracion.media)}</span>
               <span className="text-texto-suave">{valoracion.total} reseñas en Google</span>
             </p>
@@ -48,6 +50,7 @@ export function Resenas({ resenas, valoracion, fichaGoogle, cta, corta }: Props)
 
         {primera && (
           <figure data-aparecer className="m-0 max-w-[880px]">
+            <Estrellas puntuacion={primera.puntuacion} tamano={20} className="mb-5" />
             <blockquote className="m-0 font-titulo text-[clamp(1.5rem,1.2rem+1vw,2rem)] leading-[1.3] tracking-[-0.01em]">
               <p className="m-0">«{primera.texto}»</p>
             </blockquote>
@@ -61,6 +64,7 @@ export function Resenas({ resenas, valoracion, fichaGoogle, cta, corta }: Props)
               r ? (
                 <li key={`${r.autor}-${i}`} data-aparecer className="border-t border-[var(--color-linea)] pt-5">
                   <figure className="m-0">
+                    <Estrellas puntuacion={r.puntuacion} className="mb-3" />
                     <blockquote className="m-0 text-lg leading-snug">
                       <p className="m-0">«{r.texto}»</p>
                     </blockquote>

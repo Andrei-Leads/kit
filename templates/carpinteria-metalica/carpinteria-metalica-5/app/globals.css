@@ -38,6 +38,7 @@
   --color-medio: #111315; /* fondo del medio del hero mientras carga */
   --color-pie: #0a0b0c;
   --color-filete-apagado: #3a3f44;
+  --color-estrella: #e8b93a; /* estrellas de las reseñas, amarillo dorado (Ysst, 9/12/2026) */
 
   --text-h2: clamp(1.875rem, 1.3rem + 2.4vw, 3.5rem);
   --text-h2--line-height: 1.05;

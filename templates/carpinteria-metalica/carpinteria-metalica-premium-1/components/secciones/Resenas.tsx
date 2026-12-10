@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { fechaResena, mediaVisible, type Resena, type SiteConfig, type Trabajo } from "@andrei-leads/core";
 
+import { Estrella, Estrellas } from "@/components/Estrellas";
 import { EnlaceFlecha } from "@/components/EnlaceFlecha";
 import { ParejaCta, type DatosCta } from "@/components/ParejaCta";
 import { RESPUESTA, TEXTO_WA } from "@/lib/mensajes";
@@ -30,7 +31,7 @@ function Pie({ r }: { r: Resena }) {
 
 /**
  * Reseñas (encargo §6.9): sobre alterna, una grande en Hanken 300 (la más reciente de
- * menos de 280 caracteres), dos pequeñas (una larga se corta a 6 líneas con «Leer entera»
+ * menos de 280 caracteres), dos pequeñas, cada una con sus estrellas ámbar (Ysst, 9/12/2026) (una larga se corta a 6 líneas con «Leer entera»
  * en `<details>`, sin JS), el `testimonio` de un trabajo con enlace y «Ver todas en
  * Google →». Pareja al final. Sin reseñas ni testimonio, la sección desaparece.
  */
@@ -48,13 +49,15 @@ export function Resenas({ resenas, valoracion, fichaGoogle, trabajos, cta }: Pro
             Reseñas
           </h2>
           {valoracion && (
-            <p className="m-0 text-sm text-texto-suave">
+            <p className="m-0 inline-flex items-center gap-2 text-sm text-texto-suave">
+              <Estrella />
               {mediaVisible(valoracion.media)} · {valoracion.total} reseñas en Google
             </p>
           )}
         </div>
         {grande && (
           <figure className="m-0 mt-8 max-w-[1000px] lg:mt-10" data-aparecer>
+            <Estrellas puntuacion={grande.puntuacion} tamano={24} className="mb-4" />
             <blockquote className="fino m-0 text-[32px] leading-[1.18] text-balance lg:text-[44px]">«{grande.texto}»</blockquote>
             <figcaption>
               <Pie r={grande} />
@@ -65,6 +68,7 @@ export function Resenas({ resenas, valoracion, fichaGoogle, trabajos, cta }: Pro
           <ul className="m-0 mt-12 grid list-none grid-cols-1 gap-x-6 gap-y-8 p-0 lg:mt-16 lg:grid-cols-3">
             {pequenas.map((r, i) => (
               <li key={`${r.autor}-${r.fecha ?? i}`} data-aparecer style={{ "--i": i } as CSSProperties} className="border-t border-borde pt-6">
+                <Estrellas puntuacion={r.puntuacion} tamano={18} className="mb-3" />
                 {r.texto.length > 200 ? (
                   <div className="resena-larga">
                     <p className="resena-texto m-0 text-[15px] leading-relaxed">{r.texto}</p>

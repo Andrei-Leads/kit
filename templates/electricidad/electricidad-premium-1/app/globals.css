@@ -54,6 +54,8 @@
   --color-senal-claro: color-mix(in oklab, var(--color-primario) 60%, black);
   --color-primario-hover: color-mix(in oklab, var(--color-primario) 88%, white);
   --color-linea: rgb(241 242 244 / 0.12);
+  --color-estrella: #ffd23f; /* estrellas de las reseñas (Ysst, 9/12/2026) */
+  --color-estrella-halo: rgb(255 210 63 / 0.45); /* halo de la estrella llena */
   --color-velo: rgb(13 15 18 / 0.64);
   --color-cabecera: rgb(13 15 18 / 0.9);
   --color-barra: rgb(13 15 18 / 0.94);
