@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { telefonoVisible } from "@/lib/formato";
@@ -26,7 +26,7 @@ export function TarjetaTrabajo({ telefono, whatsapp, mensaje }: Props) {
           mensaje={mensaje}
           className={buttonVariants({ variant: "whatsappSecundario" })}
         >
-          <MessageCircle aria-hidden="true" className="size-5" />
+          <LogoWhatsApp aria-hidden="true" className="size-5" />
           <span>Escribir por WhatsApp</span>
         </BotonWhatsApp>
       )}

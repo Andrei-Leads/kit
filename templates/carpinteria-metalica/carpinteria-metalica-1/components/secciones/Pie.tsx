@@ -5,8 +5,9 @@ import {
   enlacesLegales,
   formatearHorario,
   type SiteConfig,
+  LogoWhatsApp,
 } from "@andrei-leads/core";
-import { ExternalLink, Mail, MessageCircle, Phone } from "lucide-react";
+import { ExternalLink, Mail, Phone } from "lucide-react";
 
 import { anioActual } from "@/lib/anio";
 import {
@@ -66,7 +67,7 @@ export async function Pie({ negocio, contacto, redes, items }: Props) {
                 mensaje={mensajeGeneral(contacto)}
                 className={enlace}
               >
-                <MessageCircle aria-hidden="true" strokeWidth={1.5} className="size-[18px] flex-none" />
+                <LogoWhatsApp aria-hidden="true" strokeWidth={1.5} className="size-[18px] flex-none" />
                 <span>WhatsApp</span>
               </BotonWhatsApp>
             )}

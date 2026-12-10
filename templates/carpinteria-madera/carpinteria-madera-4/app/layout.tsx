@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import { Big_Shoulders, Instrument_Sans } from "next/font/google";
-import { Analitica, contraste, crearMetadatos, DatosEstructurados, estiloMarca } from "@andrei-leads/core";
+import { Analitica, contraste, crearMetadatos, DatosEstructurados, estiloMarca, AvisoCookies } from "@andrei-leads/core";
 
 import "./globals.css";
 import config from "@/site.config";
@@ -49,6 +49,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-dvh flex-col pb-[calc(56px+env(safe-area-inset-bottom))] lg:pb-0">
         <DatosEstructurados config={config} />
         <Analitica config={config} />
+        <AvisoCookies config={config} />
         <a
           href="#contenido"
           className="ft fixed top-2 left-2 z-50 -translate-y-[200%] bg-negro px-4 py-3 text-lg text-sobre-negro focus-visible:translate-y-0"

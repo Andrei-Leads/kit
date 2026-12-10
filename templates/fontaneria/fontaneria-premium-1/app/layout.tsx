@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Inter_Tight } from "next/font/google";
-import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca } from "@andrei-leads/core";
+import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca, AvisoCookies } from "@andrei-leads/core";
 import "./globals.css";
 
 import config from "@/site.config";
@@ -43,6 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-dvh flex-col">
         <DatosEstructurados config={config} />
         <Analitica config={config} />
+        <AvisoCookies config={config} />
         <a
           href="#contenido"
           className="fixed top-3 left-3 z-[60] -translate-y-[200%] rounded-boton bg-white px-5 py-3 font-medium text-tinta focus-visible:translate-y-0"

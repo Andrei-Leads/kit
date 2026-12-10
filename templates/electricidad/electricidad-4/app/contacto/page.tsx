@@ -6,6 +6,7 @@ import {
   metadatosPagina,
   telefonoVisible,
   urlComoLlegar,
+  MapaGoogle,
 } from "@andrei-leads/core";
 
 import { Migas } from "@/components/base/Migas";
@@ -98,6 +99,12 @@ export default function Page() {
         </div>
       </div>
       <Zonas zonas={zonas} />
+      <section aria-labelledby="h2-mapa" className="contenedor mt-[clamp(32px,5vw,64px)]">
+        <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
+          Dónde estamos
+        </h2>
+        <MapaGoogle config={config} className="aspect-[4/3] rounded-tarjeta sm:aspect-[21/9]" />
+      </section>
       <div className="h-[clamp(40px,6vw,72px)]" />
     </Marco>
   );

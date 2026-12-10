@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { formatearHorario, listaY, metadatosPagina, urlComoLlegar } from "@andrei-leads/core";
+import { formatearHorario, listaY, metadatosPagina, urlComoLlegar, MapaGoogle } from "@andrei-leads/core";
 
 import config from "@/site.config";
 import { Pareja } from "@/components/Botones";
@@ -76,6 +76,12 @@ export default function Page() {
             )}
           </div>
         </div>
+      </section>
+      <section aria-labelledby="h2-mapa" className="contenedor pb-[clamp(48px,6vw,96px)]">
+        <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
+          Dónde estamos
+        </h2>
+        <MapaGoogle config={config} className="aspect-[4/3] rounded-tarjeta sm:aspect-[21/9]" />
       </section>
     </>
   );

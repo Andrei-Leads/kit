@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Public_Sans } from "next/font/google";
-import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca } from "@andrei-leads/core";
+import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca, AvisoCookies } from "@andrei-leads/core";
 
 import "./globals.css";
 import config from "@/site.config";
@@ -37,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-dvh pb-[calc(56px+env(safe-area-inset-bottom))] lg:pb-0">
         <DatosEstructurados config={config} />
         <Analitica config={config} />
+        <AvisoCookies config={config} />
         {children}
         <BarraMovil telefono={contacto.telefono} whatsapp={contacto.whatsapp} mensaje={mensajeTaller(contacto)} />
       </body>

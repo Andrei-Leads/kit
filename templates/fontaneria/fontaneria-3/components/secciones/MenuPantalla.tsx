@@ -1,7 +1,6 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
-import { BotonLlamada, BotonWhatsApp, type Ancla, type Imagen } from "@andrei-leads/core";
-import { MessageCircle } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, type Ancla, type Imagen, LogoWhatsApp } from "@andrei-leads/core";
 
 import { CerrarMenuAlSalir } from "@/components/CerrarMenuAlSalir";
 import { ContenidoLlamada } from "@/components/Pareja";
@@ -65,7 +64,7 @@ export function MenuPantalla({ enlaces, nombre, logo, telefono, whatsapp, mensaj
         </BotonLlamada>
         {whatsapp && (
           <BotonWhatsApp numero={whatsapp} mensaje={mensaje} className={cn(whatsappPagina, "max-w-[360px] flex-[1_1_14rem]")}>
-            <MessageCircle aria-hidden="true" strokeWidth={2.2} className="size-[22px] flex-none" />
+            <LogoWhatsApp aria-hidden="true" strokeWidth={2.2} className="size-[22px] flex-none" />
             Escribir por WhatsApp
           </BotonWhatsApp>
         )}

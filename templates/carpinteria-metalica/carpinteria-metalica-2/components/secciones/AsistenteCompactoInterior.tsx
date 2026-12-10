@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { KeyboardEvent } from "react";
-import { BotonWhatsApp } from "@andrei-leads/core";
-import { Check, MessageCircle } from "lucide-react";
+import { BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { Check } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { MENSAJE_GENERICO, mensajeAsistente } from "@/lib/mensajes";
@@ -172,7 +172,7 @@ export function AsistenteCompactoInterior({ servicios, numero, servicioFijo }: P
             mensaje={MENSAJE_GENERICO}
             className={buttonVariants({ variant: "whatsappSecundario" })}
           >
-            <MessageCircle aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
+            <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
             <span>Pregúntanos por WhatsApp</span>
           </BotonWhatsApp>
         </div>
@@ -287,7 +287,7 @@ export function AsistenteCompactoInterior({ servicios, numero, servicioFijo }: P
               mensaje={mensaje}
               className={buttonVariants({ variant: "whatsappAsistente" })}
             >
-              <MessageCircle aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
+              <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
               <span>Enviar por WhatsApp</span>
             </BotonWhatsApp>
             <p className="m-0 text-sm text-tinta-suave">

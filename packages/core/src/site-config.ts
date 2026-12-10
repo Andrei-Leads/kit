@@ -360,6 +360,19 @@ export const siteConfigSchema = z
           .default(false),
       })
       .prefault({}),
+    /**
+     * Mapa de Google Maps (desde 0.9.0). `google: true` (por defecto): el
+     * template pinta <MapaGoogle /> y las políticas de privacidad y cookies
+     * explican que el mapa solo se carga si el visitante lo pulsa.
+     * `google: false` quita el mapa y esos apartados.
+     */
+    mapa: z
+      .object({
+        google: z
+          .boolean({ error: "mapa.google debe ser true o false" })
+          .default(true),
+      })
+      .prefault({}),
   })
   .superRefine((config, ctx) => {
     const slugsServicios = new Set(config.servicios.map((s) => s.slug));

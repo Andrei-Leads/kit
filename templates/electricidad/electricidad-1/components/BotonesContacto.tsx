@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { BotonLlamada, BotonWhatsApp } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { telefonoVisible } from "@/lib/formato";
@@ -82,7 +82,7 @@ export function WhatsApp({
       mensaje={mensaje}
       className={cn(buttonVariants({ variant: VARIANTE_WHATSAPP[variante] }), className)}
     >
-      <MessageCircle aria-hidden="true" strokeWidth={2} strokeLinejoin="round" className="size-5 flex-none" />
+      <LogoWhatsApp aria-hidden="true" strokeWidth={2} strokeLinejoin="round" className="size-5 flex-none" />
       <span>{children}</span>
     </BotonWhatsApp>
   );

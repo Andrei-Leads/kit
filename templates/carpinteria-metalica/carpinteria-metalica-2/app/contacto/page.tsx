@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { BotonLlamada, BotonWhatsApp, metadatosPagina } from "@andrei-leads/core";
-import { Mail, MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, metadatosPagina, MapaGoogle, LogoWhatsApp } from "@andrei-leads/core";
+import { Mail, Phone } from "lucide-react";
 
 import { Migas } from "@/components/Migas";
 import { AsistenteCompacto } from "@/components/secciones/AsistenteCompacto";
@@ -36,7 +36,7 @@ export default function Page() {
                   mensaje={mensajeGeneral(contacto)}
                   className={buttonVariants({ variant: "whatsappSecundario" })}
                 >
-                  <MessageCircle aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
+                  <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} className="size-5 flex-none" />
                   Pregúntanos por WhatsApp
                 </BotonWhatsApp>
               )}
@@ -57,6 +57,12 @@ export default function Page() {
         )}
       </section>
       <Zonas zonas={zonas} className="pt-0" />
+      <section aria-labelledby="h2-mapa" className="contenedor pb-[clamp(48px,6vw,96px)]">
+        <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
+          Dónde estamos
+        </h2>
+        <MapaGoogle config={config} className="aspect-[4/3] rounded-tarjeta sm:aspect-[21/9]" />
+      </section>
     </>
   );
 }

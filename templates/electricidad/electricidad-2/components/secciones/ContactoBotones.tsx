@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp, mensajeGeneral, type SiteConfig, telefonoVisible } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, mensajeGeneral, type SiteConfig, telefonoVisible, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { textos } from "@/lib/textos";
@@ -28,7 +28,7 @@ export function ContactoBotones({ contacto }: Props) {
           mensaje={mensajeGeneral(contacto)}
           className={cn(buttonVariants({ variant: "whatsappLinea" }), "min-h-14 text-lg")}
         >
-          <MessageCircle aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
+          <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
           <span>{textos.whatsapp}</span>
         </BotonWhatsApp>
       )}

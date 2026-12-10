@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
-import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca } from "@andrei-leads/core";
+import { Analitica, crearMetadatos, DatosEstructurados, estiloMarca, AvisoCookies } from "@andrei-leads/core";
 
 import "./globals.css";
 import config from "@/site.config";
@@ -35,6 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-dvh flex-col bg-fondo text-texto pb-[calc(4.25rem+env(safe-area-inset-bottom))] lg:pb-0">
         <DatosEstructurados config={config} />
         <Analitica config={config} />
+        <AvisoCookies config={config} />
         <a
           href="#contenido"
           className="sr-only z-50 bg-primario px-4 py-3 font-bold text-sobre-primario focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:outline-3 focus:outline-offset-2 focus:outline-foco"

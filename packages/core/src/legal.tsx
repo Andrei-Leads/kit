@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { SiteConfig } from "./site-config";
+import { PreferenciasCookies } from "./aviso-cookies-cliente";
 
 /** Rutas que todo template debe enlazar desde su pie de página. */
 export const enlacesLegales = [
@@ -129,6 +130,21 @@ export function PoliticaPrivacidad({ config }: { config: SiteConfig }) {
         </>
       )}
 
+      {config.mapa.google && (
+        <>
+          <H2>Mapa de Google Maps</H2>
+          <p>
+            Para enseñarte dónde estamos, esta web muestra un mapa de Google Maps, un servicio de
+            Google Ireland Limited. El mapa solo se carga si aceptas las cookies en el aviso de
+            cookies o si pulsas «Ver mapa». Entonces tu navegador se conecta con Google, que recibe tu
+            dirección IP y puede usar sus propias cookies según su política de privacidad
+            (policies.google.com/privacy). La base legal es tu consentimiento (artículo 6.1.a del
+            RGPD), que puedes retirar cuando quieras desde la política de cookies. Si no lo das, no
+            se envía nada a Google.
+          </p>
+        </>
+      )}
+
       <H2>Tus derechos</H2>
       <p>
         Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación
@@ -145,10 +161,27 @@ export function PoliticaCookies({ config }: { config: SiteConfig }) {
     <Documento titulo="Política de cookies">
       <p>Una cookie es un pequeño archivo que un sitio web guarda en tu navegador.</p>
       <p>
-        Este sitio web de {config.negocio.nombre} no utiliza cookies de análisis, de publicidad
-        ni de terceros. Solo podría usar cookies técnicas imprescindibles para su funcionamiento,
+        Este sitio web de {config.negocio.nombre} no utiliza cookies de análisis ni de publicidad,
+        y no instala cookies de terceros sin que tú lo pidas. Solo podría usar cookies técnicas imprescindibles para su funcionamiento,
         que no requieren consentimiento.
       </p>
+      {config.mapa.google && (
+        <>
+          <H2>Mapa de Google Maps</H2>
+          <p>
+            La web muestra un mapa de Google Maps. Al cargarse, Google (Google Ireland Limited)
+            instala sus propias cookies en tu navegador según su política
+            (policies.google.com/technologies/cookies). Por eso el mapa solo se carga si las aceptas en
+            el aviso de cookies o si pulsas «Ver mapa». Si las rechazas o no decides, Google no
+            instala ninguna cookie y en su lugar ves la dirección y un enlace a Google Maps.
+          </p>
+          <p>
+            Tu elección se guarda en tu navegador (almacenamiento local, clave «consentimiento-cookies»)
+            durante 13 meses, solo para no volver a preguntarte. Después te lo preguntaremos de nuevo.
+          </p>
+          <PreferenciasCookies />
+        </>
+      )}
       <p>
         Si en el futuro se incorporan otras cookies, esta política se actualizará y se te pedirá
         el consentimiento antes de instalarlas.

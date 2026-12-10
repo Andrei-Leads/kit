@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { EnlacePresupuesto } from "@/components/EnlacePresupuesto";
 import { buttonVariants } from "@/components/ui/button";
@@ -31,7 +31,7 @@ export function CtaFinal({ telefono, whatsapp, mensaje, conAsistente }: Props) {
             <>
               {conAsistente ? (
                 <EnlacePresupuesto className={buttonVariants({ variant: "bandaCta" })}>
-                  <MessageCircle aria-hidden="true" strokeWidth={1.5} className="size-5" />
+                  <LogoWhatsApp aria-hidden="true" strokeWidth={1.5} className="size-5" />
                   Pedir presupuesto
                 </EnlacePresupuesto>
               ) : (
@@ -40,7 +40,7 @@ export function CtaFinal({ telefono, whatsapp, mensaje, conAsistente }: Props) {
                   mensaje={mensaje}
                   className={buttonVariants({ variant: "bandaCta" })}
                 >
-                  <MessageCircle aria-hidden="true" strokeWidth={1.5} className="size-5" />
+                  <LogoWhatsApp aria-hidden="true" strokeWidth={1.5} className="size-5" />
                   Pedir presupuesto por WhatsApp
                 </BotonWhatsApp>
               )}

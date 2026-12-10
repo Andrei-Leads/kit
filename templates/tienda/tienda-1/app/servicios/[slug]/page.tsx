@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { BotonLlamada, BotonWhatsApp, metadatosServicio } from "@andrei-leads/core";
-import { MessageCircle, Package, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, metadatosServicio, LogoWhatsApp } from "@andrei-leads/core";
+import { Package, Phone } from "lucide-react";
 
 import config from "@/site.config";
 import { Foto } from "@/components/Foto";
@@ -117,7 +117,7 @@ export default async function Page({ params }: PageProps<"/servicios/[slug]">) {
                     mensaje={mensajeServicio(servicio)}
                     className={buttonVariants({ variant: "principalGrande" })}
                   >
-                    <MessageCircle aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
+                    <LogoWhatsApp aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
                     <span>Pide presupuesto de {servicio.titulo} por WhatsApp</span>
                   </BotonWhatsApp>
                 )}

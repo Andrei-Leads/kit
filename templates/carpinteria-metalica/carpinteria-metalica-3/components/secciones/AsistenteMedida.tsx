@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { BotonWhatsApp } from "@andrei-leads/core";
-import { MessageCircle } from "lucide-react";
+import { BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
 
 import { buttonVariants } from "@/components/ui/button";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
@@ -72,7 +71,7 @@ export function AsistenteMedida({ servicios, whatsapp }: Props) {
         mensaje={mensaje}
         className={buttonVariants({ variant: "whatsappAsistente" })}
       >
-        <MessageCircle aria-hidden="true" className="size-5 flex-none" />
+        <LogoWhatsApp aria-hidden="true" className="size-5 flex-none" />
         <span>Envíanos una foto del hueco y medidas aproximadas</span>
       </BotonWhatsApp>
     </div>

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BotonLlamada, BotonWhatsApp, type Imagen, type SiteConfig } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, type Imagen, type SiteConfig, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { telefonoVisible } from "@/lib/formato";
@@ -58,7 +58,7 @@ export function Cabecera({ nombre, logo, contacto, items }: Props) {
             mensaje={mensajeGeneral(contacto)}
             className={cn(buttonVariants({ variant: "cabecera" }), "hidden md:inline-flex")}
           >
-            <MessageCircle aria-hidden="true" strokeWidth={2} className="size-[18px] flex-none" />
+            <LogoWhatsApp aria-hidden="true" strokeWidth={2} className="size-[18px] flex-none" />
             <span>WhatsApp</span>
           </BotonWhatsApp>
         ) : (
@@ -81,7 +81,7 @@ export function Cabecera({ nombre, logo, contacto, items }: Props) {
                   mensaje={mensajeGeneral(contacto)}
                   className={cn(buttonVariants({ variant: "principalGrande" }), "w-full")}
                 >
-                  <MessageCircle aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
+                  <LogoWhatsApp aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
                   WhatsApp
                 </BotonWhatsApp>
               )}

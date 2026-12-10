@@ -10,6 +10,7 @@ import {
   metadatosPagina,
   telefonoVisible,
   urlComoLlegar,
+  MapaGoogle,
 } from "@andrei-leads/core";
 
 import config from "@/site.config";
@@ -141,6 +142,12 @@ export default function Page() {
           </div>
         ))}
       </dl>
+      <section aria-labelledby="h2-mapa" className="col-span-full mt-[clamp(32px,5vw,64px)] w-full basis-full">
+        <h2 id="h2-mapa" className="mb-4 font-titulo text-[clamp(1.375rem,1.1rem+1vw,1.75rem)] leading-tight font-semibold">
+          Dónde estamos
+        </h2>
+        <MapaGoogle config={config} className="aspect-[4/3] rounded-tarjeta sm:aspect-[21/9]" />
+      </section>
     </section>
   );
 }

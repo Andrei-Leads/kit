@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 // Única importación de valores de core en cliente: con core ≥ 0.5.1 (`sideEffects`) solo
 // se lleva estos botones, sin zod ni el contrato.
-import { BotonLlamada, BotonWhatsApp } from "@andrei-leads/core";
+import { BotonLlamada, BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
 // clsx y no cn(): cn arrastra tailwind-merge al navegador.
 import { clsx } from "clsx";
 
@@ -115,9 +115,7 @@ export function AsistenteEstancia({ servicios, numero, telefono }: Props) {
           </blockquote>
           <div className="mt-8 flex flex-wrap gap-3">
             <BotonWhatsApp numero={numero} mensaje={mensaje} className="cta cta-principal flex-[1_1_auto]">
-              <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-              </svg>
+              <LogoWhatsApp size={18} className="flex-none" />
               Enviar por WhatsApp
             </BotonWhatsApp>
             <BotonLlamada telefono={telefono} className="cta cta-secundario-claro flex-[1_1_auto]">

@@ -1,5 +1,5 @@
-import { type Ancla, BotonLlamada, BotonWhatsApp, telefonoVisible } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { type Ancla, BotonLlamada, BotonWhatsApp, telefonoVisible, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { textos } from "@/lib/textos";
@@ -35,7 +35,7 @@ export function BarraMovil({ items, telefono, whatsapp, mensaje, email, horario 
       whatsapp={
         whatsapp && (
           <BotonWhatsApp numero={whatsapp} mensaje={mensaje} className={buttonVariants({ variant: "barraWhatsapp" })}>
-            <MessageCircle aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
+            <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
             <span>{textos.whatsapp}</span>
           </BotonWhatsApp>
         )

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BotonLlamada, BotonWhatsApp } from "@andrei-leads/core";
-import { ArrowRight, MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, LogoWhatsApp } from "@andrei-leads/core";
+import { ArrowRight, Phone } from "lucide-react";
 
 import config from "@/site.config";
 import { LetraTramada, SeparadorDoble } from "@/components/Decorados";
@@ -55,7 +55,7 @@ export default function NotFound() {
           <div className="flex flex-col gap-3">
             {whatsapp && (
               <BotonWhatsApp numero={whatsapp} mensaje={MENSAJE_NO_ENCONTRADA} className={buttonVariants({ variant: "principalGrande" })}>
-                <MessageCircle aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
+                <LogoWhatsApp aria-hidden="true" strokeWidth={2} className="size-5 flex-none" />
                 Pregúntanos por WhatsApp
               </BotonWhatsApp>
             )}

@@ -1,5 +1,5 @@
-import { BotonLlamada, BotonWhatsApp, mensajeGeneral, type SiteConfig, telefonoVisible } from "@andrei-leads/core";
-import { MessageCircle, Phone } from "lucide-react";
+import { BotonLlamada, BotonWhatsApp, mensajeGeneral, type SiteConfig, telefonoVisible, LogoWhatsApp } from "@andrei-leads/core";
+import { Phone } from "lucide-react";
 
 import { Corte, type Fondo } from "@/components/Corte";
 import { buttonVariants } from "@/components/ui/button";
@@ -64,7 +64,7 @@ export function CtaFinal({
                 mensaje={mensaje ?? mensajeGeneral(contacto)}
                 className={buttonVariants({ variant: "bandaCtaWhatsapp" })}
               >
-                <MessageCircle aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
+                <LogoWhatsApp aria-hidden="true" strokeWidth={1.75} strokeLinejoin="round" className="size-5 flex-none" />
                 <span>{etiquetaWhatsapp}</span>
               </BotonWhatsApp>
             )}
