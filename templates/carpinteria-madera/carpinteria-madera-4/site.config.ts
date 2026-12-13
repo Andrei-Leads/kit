@@ -45,31 +45,31 @@ export default defineSiteConfig({
       descripcion: "Cocinas de madera y lacadas, diseñadas con tu interiorista o con nosotros.",
       contenido: ["Fabricamos cada módulo en el obrador.", "Coordinamos con marmolista y electricista."],
       incluye: ["Diseño", "Fabricación", "Montaje"],
-      imagenes: [ia("cocina-fresno-gracia.jpg", "Cocina de fresno con encimera de mármol")],
+      imagenes: [ia("cocina-fresno-gracia.webp", "Cocina de fresno con encimera de mármol")],
     },
     {
       titulo: "Armarios y vestidores",
       slug: "armarios-y-vestidores",
       descripcion: "De suelo a techo, también en pisos con molduras.",
-      imagenes: [ia("armario-roble-eixample.jpg", "Armario de roble con molduras")],
+      imagenes: [ia("armario-roble-eixample.webp", "Armario de roble con molduras")],
     },
     {
       titulo: "Mesas y aparadores",
       slug: "mesas-y-aparadores",
       descripcion: "Mobiliario de madera maciza a medida.",
-      imagenes: [ia("hero-aparador-nogal.jpg", "Aparador de nogal")],
+      imagenes: [ia("hero-aparador-nogal.webp", "Aparador de nogal")],
     },
     {
       titulo: "Estanterías y librerías",
       slug: "estanterias",
       descripcion: "Estanterías de pared y librerías de suelo a techo.",
-      imagenes: [ia("estanteria-modular.jpg", "Estantería de nogal")],
+      imagenes: [ia("estanteria-modular.webp", "Estantería de nogal")],
     },
     {
       titulo: "Revestimientos de lamas y paneles",
       slug: "revestimientos",
       descripcion: "Paredes y techos de madera, con puertas enrasadas que desaparecen.",
-      imagenes: [ia("lamas-roble-poblenou.jpg", "Pared de lamas de roble con una puerta enrasada")],
+      imagenes: [ia("lamas-roble-poblenou.webp", "Pared de lamas de roble con una puerta enrasada")],
     },
     {
       titulo: "Encargos para interioristas",
@@ -77,7 +77,7 @@ export default defineSiteConfig({
       descripcion: "Fabricamos a partir de los planos de tu estudio, en viviendas y locales.",
       // «Hola, quiero presupuesto para encargos para interioristas.» sonaba raro: mensaje propio.
       mensajeWhatsapp: "Hola, soy interiorista y quiero presupuesto para un encargo.",
-      imagenes: [ia("mostrador-born.jpg", "Mostrador de roble en una tienda")],
+      imagenes: [ia("mostrador-born.webp", "Mostrador de roble en una tienda")],
     },
   ],
   trabajos: [
@@ -91,8 +91,8 @@ export default defineSiteConfig({
       superficie: "9 m²",
       duracion: "6 semanas",
       contenido: ["Diseñada con el interiorista del cliente."],
-      imagenes: [ia("cocina-fresno-gracia.jpg", "Cocina de fresno terminada")],
-      antes: ia("cocina-antes-gracia.jpg", "La cocina antes de la reforma"),
+      imagenes: [ia("cocina-fresno-gracia.webp", "Cocina de fresno terminada")],
+      antes: ia("cocina-antes-gracia.webp", "La cocina antes de la reforma"),
       testimonio: { autor: "Marta P.", texto: "Exactamente lo que dibujamos, y en el plazo." },
     },
     {
@@ -104,7 +104,7 @@ export default defineSiteConfig({
       servicio: "armarios-y-vestidores",
       superficie: "3,1 m lineales",
       duracion: "4 semanas",
-      imagenes: [ia("armario-roble-eixample.jpg", "Armario de roble")],
+      imagenes: [ia("armario-roble-eixample.webp", "Armario de roble")],
     },
     {
       titulo: "Aparador de nogal",
@@ -114,7 +114,7 @@ export default defineSiteConfig({
       anio: 2026,
       servicio: "mesas-y-aparadores",
       superficie: "2,2 m",
-      imagenes: [ia("hero-aparador-nogal.jpg", "Aparador de nogal")],
+      imagenes: [ia("hero-aparador-nogal.webp", "Aparador de nogal")],
     },
     {
       titulo: "Mesa de comedor",
@@ -124,7 +124,7 @@ export default defineSiteConfig({
       anio: 2025,
       servicio: "mesas-y-aparadores",
       duracion: "3 semanas",
-      imagenes: [ia("mesa-comedor.jpg", "Mesa de comedor de roble")],
+      imagenes: [ia("mesa-comedor.webp", "Mesa de comedor de roble")],
     },
     {
       titulo: "Pared de lamas",
@@ -135,7 +135,7 @@ export default defineSiteConfig({
       servicio: "revestimientos",
       superficie: "12 m²",
       duracion: "2 semanas",
-      imagenes: [ia("lamas-roble-poblenou.jpg", "Pared de lamas de roble con puerta enrasada")],
+      imagenes: [ia("lamas-roble-poblenou.webp", "Pared de lamas de roble con puerta enrasada")],
     },
     {
       titulo: "Mostrador en el Born",
@@ -145,7 +145,7 @@ export default defineSiteConfig({
       anio: 2025,
       servicio: "interioristas",
       duracion: "5 semanas",
-      imagenes: [ia("mostrador-born.jpg", "Mostrador de roble en una tienda")],
+      imagenes: [ia("mostrador-born.webp", "Mostrador de roble en una tienda")],
     },
     // Sin servicio a propósito: solo sale con el filtro «Todas».
     {
@@ -154,7 +154,7 @@ export default defineSiteConfig({
       descripcion: "Banco con zapatero sobre baldosa hidráulica.",
       ubicacion: "Sant Andreu, Barcelona",
       anio: 2024,
-      imagenes: [ia("banco-recibidor.jpg", "Banco recibidor de roble sobre baldosa hidráulica")],
+      imagenes: [ia("banco-recibidor.webp", "Banco recibidor de roble sobre baldosa hidráulica")],
     },
   ],
   valoracion: { media: 4.9, total: 52 },
@@ -174,13 +174,13 @@ export default defineSiteConfig({
   garantias: ["Presupuesto cerrado con plano", "Plazo de entrega en contrato", "Cinco años de garantía en estructura"],
   marcas: ["Blum", "Salice"],
   galeria: [
-    { ...ia("detalle-ensamble-bn.jpg", "Ensamble a inglete en blanco y negro"), titulo: "Ensamble a inglete" },
-    { ...ia("detalle-tirador-bn.jpg", "Tirador mecanizado en el canto de un frente, en blanco y negro"), titulo: "Tirador mecanizado" },
-    { ...ia("cabecero-nogal.jpg", "Cabecero de nogal"), titulo: "Cabecero" },
+    { ...ia("detalle-ensamble-bn.webp", "Ensamble a inglete en blanco y negro"), titulo: "Ensamble a inglete" },
+    { ...ia("detalle-tirador-bn.webp", "Tirador mecanizado en el canto de un frente, en blanco y negro"), titulo: "Tirador mecanizado" },
+    { ...ia("cabecero-nogal.webp", "Cabecero de nogal"), titulo: "Cabecero" },
   ],
   empresa: {
     historia: ["Abrimos el obrador en 2011 en un antiguo taller textil del Poblenou."],
-    imagenes: [ia("obrador-bn.jpg", "Obrador con piezas en proceso"), ia("obrador-tablones-bn.jpg", "Tablones apoyados en la pared del obrador")],
+    imagenes: [ia("obrador-bn.webp", "Obrador con piezas en proceso"), ia("obrador-tablones-bn.webp", "Tablones apoyados en la pared del obrador")],
     equipo: [
       { nombre: "Jaume M.", cargo: "Carpintero" },
       { nombre: "Clara S.", cargo: "Diseño y presupuestos" },

@@ -42,7 +42,7 @@ export default defineSiteConfig({
         "Montamos en dos o tres días y dejamos los frentes ajustados al milímetro.",
       ],
       incluye: ["Medición en casa", "Diseño y muestras de madera", "Fabricación y montaje"],
-      imagenes: [ia("cocina-roble.jpg", "Cocina con frentes de roble y suelo hidráulico")],
+      imagenes: [ia("cocina-roble.webp", "Cocina con frentes de roble y suelo hidráulico")],
       preguntas: [
         { pregunta: "¿Hacéis también la encimera?", respuesta: "Sí, de madera o de piedra, a través de marmolistas de confianza." },
       ],
@@ -53,28 +53,28 @@ export default defineSiteConfig({
       descripcion: "Aprovechamos cada centímetro del hueco, del suelo al techo.",
       contenido: ["Interiores pensados para tu ropa: barras, cajones y baldas donde las necesitas."],
       incluye: ["Interior a medida", "Puertas abatibles o correderas"],
-      imagenes: [ia("vestidor-fresno.jpg", "Vestidor de fresno en un dormitorio")],
+      imagenes: [ia("vestidor-fresno.webp", "Vestidor de fresno en un dormitorio")],
     },
     {
       titulo: "Puertas de paso",
       slug: "puertas-de-paso",
       descripcion: "Puertas de madera maciza o lacadas, con sus marcos y herrajes.",
       imagenes: [
-        ia("puerta-paso.jpg", "Puerta de paso de roble en un pasillo"),
-        ia("puerta-herraje.jpg", "Manilla de latón en el canto de una puerta de roble"),
+        ia("puerta-paso.webp", "Puerta de paso de roble en un pasillo"),
+        ia("puerta-herraje.webp", "Manilla de latón en el canto de una puerta de roble"),
       ],
     },
     {
       titulo: "Librerías y muebles de salón",
       slug: "librerias-y-salon",
       descripcion: "Librerías en hueco, muebles de televisión y aparadores.",
-      imagenes: [ia("libreria-salon.jpg", "Librería de madera en un hueco de pared")],
+      imagenes: [ia("libreria-salon.webp", "Librería de madera en un hueco de pared")],
     },
     {
       titulo: "Muebles de baño",
       slug: "muebles-de-bano",
       descripcion: "Muebles de lavabo de madera tratada para la humedad.",
-      imagenes: [ia("bano-mueble.jpg", "Mueble de lavabo de roble")],
+      imagenes: [ia("bano-mueble.webp", "Mueble de lavabo de roble")],
     },
     // Sin foto a propósito: enseña la ficha tipográfica de servicio.
     {
@@ -93,7 +93,7 @@ export default defineSiteConfig({
       servicio: "cocinas-a-medida",
       superficie: "14 m²",
       duracion: "6 semanas",
-      imagenes: [ia("cocina-fresno-alboraya.jpg", "Cocina de fresno con isla junto a una ventana con persiana")],
+      imagenes: [ia("cocina-fresno-alboraya.webp", "Cocina de fresno con isla junto a una ventana con persiana")],
     },
     {
       titulo: "Cocina de roble en Russafa",
@@ -105,8 +105,8 @@ export default defineSiteConfig({
       superficie: "11 m²",
       duracion: "5 semanas",
       contenido: ["Conservamos el suelo hidráulico original y ajustamos los zócalos a su desnivel."],
-      imagenes: [ia("cocina-roble.jpg", "Cocina de roble terminada"), ia("cocina-canto.jpg", "Detalle del canto de la encimera")],
-      antes: ia("cocina-roble-antes.jpg", "La misma cocina antes, con muebles de formica"),
+      imagenes: [ia("cocina-roble.webp", "Cocina de roble terminada"), ia("cocina-canto.webp", "Detalle del canto de la encimera")],
+      antes: ia("cocina-roble-antes.webp", "La misma cocina antes, con muebles de formica"),
       testimonio: { autor: "Clara M.", texto: "Ajustaron todo a un suelo que no estaba recto. Parece que la cocina siempre estuvo ahí." },
     },
     {
@@ -118,7 +118,7 @@ export default defineSiteConfig({
       servicio: "armarios-y-vestidores",
       superficie: "4,2 m lineales",
       duracion: "3 semanas",
-      imagenes: [ia("vestidor-fresno.jpg", "Vestidor de fresno"), ia("vestidor-cajon.jpg", "Cajón con cola de milano")],
+      imagenes: [ia("vestidor-fresno.webp", "Vestidor de fresno"), ia("vestidor-cajon.webp", "Cajón con cola de milano")],
     },
     {
       titulo: "Ocho puertas de roble en Benimaclet",
@@ -128,7 +128,7 @@ export default defineSiteConfig({
       anio: 2025,
       servicio: "puertas-de-paso",
       duracion: "2 días de montaje",
-      imagenes: [ia("puerta-paso.jpg", "Puerta de roble en un pasillo")],
+      imagenes: [ia("puerta-paso.webp", "Puerta de roble en un pasillo")],
     },
     {
       titulo: "Librería del Cabanyal",
@@ -138,7 +138,7 @@ export default defineSiteConfig({
       anio: 2024,
       servicio: "librerias-y-salon",
       superficie: "3,6 m lineales",
-      imagenes: [ia("libreria-salon.jpg", "Librería de madera en un salón")],
+      imagenes: [ia("libreria-salon.webp", "Librería de madera en un salón")],
     },
     {
       titulo: "Mueble de baño en Burjassot",
@@ -147,7 +147,7 @@ export default defineSiteConfig({
       ubicacion: "Burjassot",
       anio: 2026,
       servicio: "muebles-de-bano",
-      imagenes: [ia("bano-mueble.jpg", "Mueble de lavabo suspendido")],
+      imagenes: [ia("bano-mueble.webp", "Mueble de lavabo suspendido")],
     },
   ],
   valoracion: { media: 4.9, total: 86 },
@@ -185,19 +185,19 @@ export default defineSiteConfig({
       "Abrimos el taller en 1994 en Campanar.",
       "Hoy somos cuatro y seguimos fabricando cada pieza a mano y a máquina en el mismo sitio.",
     ],
-    imagenes: [ia("taller-banco.jpg", "Banco de trabajo con tablones de roble"), ia("taller-tablones.jpg", "Tablones apilados en el taller")],
+    imagenes: [ia("taller-banco.webp", "Banco de trabajo con tablones de roble"), ia("taller-tablones.webp", "Tablones apilados en el taller")],
     equipo: [
       { nombre: "Vicent E.", cargo: "Fundador" },
       { nombre: "Pau E.", cargo: "Taller y montaje" },
     ],
   },
   imagenesHero: [
-    ia("hero-veta.jpg", "Canto de una encimera de roble con un cajón entreabierto y tirador de latón"),
-    ia("tarima-luz.jpg", "Tarima de roble con luz rasante"),
+    ia("hero-veta.webp", "Canto de una encimera de roble con un cajón entreabierto y tirador de latón"),
+    ia("tarima-luz.webp", "Tarima de roble con luz rasante"),
   ],
   galeria: [
-    { ...ia("escalera-pasamanos.jpg", "Pasamanos de nogal sobre escalera de terrazo"), titulo: "Pasamanos en Rocafort" },
-    { ...ia("recibidor-banco.jpg", "Banco recibidor con zapatero sobre suelo de terrazo"), titulo: "Banco de entrada en Godella" },
+    { ...ia("escalera-pasamanos.webp", "Pasamanos de nogal sobre escalera de terrazo"), titulo: "Pasamanos en Rocafort" },
+    { ...ia("recibidor-banco.webp", "Banco recibidor con zapatero sobre suelo de terrazo"), titulo: "Banco de entrada en Godella" },
   ],
   preguntas: [
     { pregunta: "¿Cuánto tarda un armario a medida?", respuesta: "Entre tres y cinco semanas desde que aceptas el presupuesto." },

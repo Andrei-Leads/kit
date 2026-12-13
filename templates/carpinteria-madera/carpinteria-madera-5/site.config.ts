@@ -42,7 +42,7 @@ export default defineSiteConfig({
         "Los marcos se lacan en casa, protegiendo suelos y paredes.",
       ],
       incluye: ["Desmontaje y montaje", "Lijado y fondo", "Lacado al agua"],
-      imagenes: [ia("puertas-lacadas-despues.jpg", "Puerta de paso lacada en blanco roto en un pasillo con terrazo")],
+      imagenes: [ia("puertas-lacadas-despues.webp", "Puerta de paso lacada en blanco roto en un pasillo con terrazo")],
       preguntas: [{ pregunta: "¿Amarillea el lacado?", respuesta: "Usamos lacas al agua que no amarillean con el tiempo." }],
     },
     {
@@ -52,7 +52,7 @@ export default defineSiteConfig({
       precioDesde: "desde 260 €", // PRECIO FICTICIO: borrar en la web del cliente
       contenido: [],
       incluye: [],
-      imagenes: [ia("hero-puerta-despues.jpg", "Puerta de entrada de pino restaurada y aceitada en un zaguán")],
+      imagenes: [ia("hero-puerta-despues.webp", "Puerta de entrada de pino restaurada y aceitada en un zaguán")],
       preguntas: [],
     },
     {
@@ -61,7 +61,7 @@ export default defineSiteConfig({
       descripcion: "Cómodas, mesas, sillas y armarios de familia.",
       contenido: [],
       incluye: [],
-      imagenes: [ia("comoda-despues.jpg", "Cómoda de nogal con marquetería recién encerada")],
+      imagenes: [ia("comoda-despues.webp", "Cómoda de nogal con marquetería recién encerada")],
       preguntas: [],
     },
     {
@@ -70,7 +70,7 @@ export default defineSiteConfig({
       descripcion: "Lijado y barnizado de suelos de madera.",
       contenido: [],
       incluye: [],
-      imagenes: [ia("tarima-despues.jpg", "Tarima de roble acuchillada y barnizada en mate")],
+      imagenes: [ia("tarima-despues.webp", "Tarima de roble acuchillada y barnizada en mate")],
       preguntas: [],
     },
     {
@@ -79,7 +79,7 @@ export default defineSiteConfig({
       descripcion: "Contraventanas y ventanas de madera reparadas y pintadas.",
       contenido: [],
       incluye: [],
-      imagenes: [ia("contraventana-despues.jpg", "Contraventana de lamas restaurada y pintada en verde")],
+      imagenes: [ia("contraventana-despues.webp", "Contraventana de lamas restaurada y pintada en verde")],
       preguntas: [],
     },
     {
@@ -88,7 +88,7 @@ export default defineSiteConfig({
       descripcion: "Tratamiento y consolidación de madera atacada.",
       contenido: [],
       incluye: [],
-      imagenes: [ia("carcoma-detalle.jpg", "Orificios de carcoma en la pata torneada de un mueble")],
+      imagenes: [ia("carcoma-detalle.webp", "Orificios de carcoma en la pata torneada de un mueble")],
       preguntas: [],
     },
   ],
@@ -102,8 +102,8 @@ export default defineSiteConfig({
       servicio: "restauracion-de-puertas",
       duracion: "3 semanas",
       contenido: ["Quitamos cinco capas de barniz y repusimos dos cuarterones."],
-      imagenes: [ia("hero-puerta-despues.jpg", "Puerta de entrada de pino restaurada y aceitada")],
-      antes: ia("hero-puerta-antes.jpg", "La misma puerta antes, con el barniz oscuro cuarteado"),
+      imagenes: [ia("hero-puerta-despues.webp", "Puerta de entrada de pino restaurada y aceitada")],
+      antes: ia("hero-puerta-antes.webp", "La misma puerta antes, con el barniz oscuro cuarteado"),
       testimonio: { autor: "Ferran C.", texto: "Pensábamos cambiarla. Ahora es lo que más nos gusta de la casa." },
     },
     {
@@ -116,8 +116,8 @@ export default defineSiteConfig({
       duracion: "8 días",
       precio: "1.000–1.200 €", // PRECIO FICTICIO: borrar en la web del cliente
       contenido: [],
-      imagenes: [ia("puertas-lacadas-despues.jpg", "Puerta de paso lacada en blanco roto")],
-      antes: ia("puertas-sapelli-antes.jpg", "La misma puerta en sapelli oscuro, con el barniz gastado junto al pomo"),
+      imagenes: [ia("puertas-lacadas-despues.webp", "Puerta de paso lacada en blanco roto")],
+      antes: ia("puertas-sapelli-antes.webp", "La misma puerta en sapelli oscuro, con el barniz gastado junto al pomo"),
     },
     {
       titulo: "Cómoda de la abuela",
@@ -128,8 +128,8 @@ export default defineSiteConfig({
       servicio: "muebles-antiguos",
       duracion: "4 semanas",
       contenido: [],
-      imagenes: [ia("comoda-despues.jpg", "Cómoda de nogal restaurada")],
-      antes: ia("comoda-antes.jpg", "La cómoda antes, con manchas de agua y una pata suelta"),
+      imagenes: [ia("comoda-despues.webp", "Cómoda de nogal restaurada")],
+      antes: ia("comoda-antes.webp", "La cómoda antes, con manchas de agua y una pata suelta"),
     },
     {
       titulo: "Tarima en Algirós",
@@ -141,8 +141,8 @@ export default defineSiteConfig({
       superficie: "70 m²",
       duracion: "4 días",
       contenido: [],
-      imagenes: [ia("tarima-despues.jpg", "Tarima de roble barnizada en mate")],
-      antes: ia("tarima-antes.jpg", "La misma tarima antes, gastada y con manchas de agua"),
+      imagenes: [ia("tarima-despues.webp", "Tarima de roble barnizada en mate")],
+      antes: ia("tarima-antes.webp", "La misma tarima antes, gastada y con manchas de agua"),
     },
     {
       titulo: "Contraventanas en Picanya",
@@ -152,7 +152,7 @@ export default defineSiteConfig({
       anio: 2024,
       servicio: "contraventanas",
       contenido: [],
-      imagenes: [ia("contraventana-despues.jpg", "Contraventana de lamas restaurada y pintada en verde")],
+      imagenes: [ia("contraventana-despues.webp", "Contraventana de lamas restaurada y pintada en verde")],
     },
   ],
   valoracion: { media: 4.9, total: 74 },
@@ -182,22 +182,22 @@ export default defineSiteConfig({
   empresa: {
     historia: ["Amparo aprendió el oficio en el taller de su padre, en Ciutat Vella.", "Desde 2003 restaura puertas y muebles de toda la ciudad."],
     imagenes: [
-      ia("manos-lijando.jpg", "Manos con guantes lijando un tablero"),
-      ia("taller-restauracion.jpg", "Rincón del taller con puertas y sillas esperando"),
-      ia("aceite-brocha.jpg", "Brocha aplicando aceite sobre la veta"),
+      ia("manos-lijando.webp", "Manos con guantes lijando un tablero"),
+      ia("taller-restauracion.webp", "Rincón del taller con puertas y sillas esperando"),
+      ia("aceite-brocha.webp", "Brocha aplicando aceite sobre la veta"),
     ],
     equipo: [],
   },
-  imagenesHero: [ia("hero-puerta-despues.jpg", "Puerta de entrada de pino restaurada en un zaguán")],
+  imagenesHero: [ia("hero-puerta-despues.webp", "Puerta de entrada de pino restaurada en un zaguán")],
   // Vídeo de la sección «En el taller» (encargo §5): va en `videoPano` (vídeo de sección, core 0.7.0), no
   // en el hero. No hay archivos de vídeo todavía: descomentar cuando existan public/ejemplo/taller.mp4 y
   // taller-av1.mp4 (el póster ya está).
   // videoPano: {
   //   src: "/ejemplo/taller.mp4",
   //   srcAv1: "/ejemplo/taller-av1.mp4",
-  //   poster: ia("poster-taller.jpg", "Lijadora orbital sobre una puerta con barniz viejo"),
+  //   poster: ia("poster-taller.webp", "Lijadora orbital sobre una puerta con barniz viejo"),
   // },
-  galeria: [{ ...ia("silla-enea.jpg", "Silla de enea restaurada"), titulo: "Silla de enea" }],
+  galeria: [{ ...ia("silla-enea.webp", "Silla de enea restaurada"), titulo: "Silla de enea" }],
   preguntas: [
     { pregunta: "¿Merece la pena lacar en vez de cambiar las puertas?", respuesta: "Si la puerta está sana, sí: cuesta bastante menos y no hay obra." },
     { pregunta: "¿Os lleváis las puertas?", respuesta: "Las hojas sí; los marcos se hacen en casa." },

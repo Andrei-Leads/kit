@@ -39,7 +39,7 @@ export default defineSiteConfig({
         "Ajustamos la puerta a huecos antiguos fuera de escuadra.",
       ],
       incluye: ["Medición", "Fabricación en taller", "Herrajes y colocación"],
-      imagenes: [ia("puerta-iroko-patio.jpg", "Puerta de iroko en una casa de patio")],
+      imagenes: [ia("puerta-iroko-patio.webp", "Puerta de iroko en una casa de patio")],
       preguntas: [
         { pregunta: "¿Qué madera aguanta mejor el sol?", respuesta: "El iroko, con un aceite de exterior que se renueva cada dos o tres años." },
       ],
@@ -48,25 +48,25 @@ export default defineSiteConfig({
       titulo: "Celosías y contraventanas",
       slug: "celosias",
       descripcion: "Celosías para patios y terrazas, y contraventanas a medida.",
-      imagenes: [ia("celosia-patio.jpg", "Celosía de madera en un patio")],
+      imagenes: [ia("celosia-patio.webp", "Celosía de madera en un patio")],
     },
     {
       titulo: "Cocinas de madera",
       slug: "cocinas",
       descripcion: "Cocinas de madera maciza o tablero chapado.",
-      imagenes: [ia("cocina-pino.jpg", "Cocina de pino aceitado")],
+      imagenes: [ia("cocina-pino.webp", "Cocina de pino aceitado")],
     },
     {
       titulo: "Armarios a medida",
       slug: "armarios",
       descripcion: "Armarios empotrados con puertas de cuarterones o lisas.",
-      imagenes: [ia("armario-dormitorio.jpg", "Armario con puertas de cuarterones")],
+      imagenes: [ia("armario-dormitorio.webp", "Armario con puertas de cuarterones")],
     },
     {
       titulo: "Escaleras y barandillas",
       slug: "escaleras",
       descripcion: "Peldaños, pasamanos y barandillas de madera.",
-      imagenes: [ia("escalera-madera.jpg", "Escalera con peldaños de roble")],
+      imagenes: [ia("escalera-madera.webp", "Escalera con peldaños de roble")],
     },
     // Sin foto a propósito: enseña la fila de pieza sin miniatura.
     {
@@ -86,7 +86,7 @@ export default defineSiteConfig({
       servicio: "celosias",
       superficie: "7 m²",
       duracion: "3 semanas",
-      imagenes: [ia("celosia-patio.jpg", "Celosía en un patio")],
+      imagenes: [ia("celosia-patio.webp", "Celosía en un patio")],
     },
     {
       titulo: "Cocina de pino en Bormujos",
@@ -97,7 +97,7 @@ export default defineSiteConfig({
       servicio: "cocinas",
       superficie: "10 m²",
       duracion: "6 semanas",
-      imagenes: [ia("cocina-pino.jpg", "Cocina de pino")],
+      imagenes: [ia("cocina-pino.webp", "Cocina de pino")],
     },
     {
       titulo: "Escalera en Dos Hermanas",
@@ -107,7 +107,7 @@ export default defineSiteConfig({
       anio: 2024,
       servicio: "escaleras",
       duracion: "2 semanas",
-      imagenes: [ia("escalera-madera.jpg", "Escalera de roble")],
+      imagenes: [ia("escalera-madera.webp", "Escalera de roble")],
     },
     {
       titulo: "Puerta de entrada en Triana",
@@ -119,8 +119,8 @@ export default defineSiteConfig({
       superficie: "2,6 m²",
       duracion: "5 semanas",
       contenido: ["El hueco tenía 2 cm de desplome; la puerta se hizo siguiendo la plantilla del marco."],
-      imagenes: [ia("puerta-iroko-patio.jpg", "Puerta de iroko terminada")],
-      antes: ia("puerta-antigua-antes.jpg", "La puerta antigua, con la madera agrietada"),
+      imagenes: [ia("puerta-iroko-patio.webp", "Puerta de iroko terminada")],
+      antes: ia("puerta-antigua-antes.webp", "La puerta antigua, con la madera agrietada"),
       testimonio: { autor: "Manuel O.", texto: "Nos explicaron cada paso. La puerta cierra como el primer día." },
     },
   ],
@@ -141,17 +141,17 @@ export default defineSiteConfig({
   ],
   // Una foto por paso (`proceso[].imagen`, core 0.7.0): la lámina pegajosa del proceso. Sin foto, un dibujo.
   proceso: [
-    { titulo: "Medimos en tu casa", texto: "Tomamos medidas y comprobamos escuadras y desplomes.", imagen: ia("paso-medir.jpg", "Metro y libreta junto a un hueco de pared") },
-    { titulo: "Dibujamos el despiece", texto: "Pieza a pieza, con sus medidas y uniones.", imagen: ia("paso-despiece.jpg", "Despiece a lápiz sobre el banco") },
-    { titulo: "Elegimos la madera", texto: "Según dónde va: iroko al sol, pino o roble dentro.", imagen: ia("paso-tablones.jpg", "Tablones de iroko marcados") },
-    { titulo: "Cortamos y ensamblamos", texto: "En nuestro banco, con uniones de carpintería.", imagen: ia("paso-corte.jpg", "Sierra de mesa con virutas") },
-    { titulo: "Montamos", texto: "Colocamos y ajustamos en tu casa.", imagen: ia("paso-ensamble.jpg", "Marco encolado con sargentos") },
-    { titulo: "Repasamos", texto: "Volvemos al mes para ajustar si la madera se ha movido.", imagen: ia("paso-montaje.jpg", "Puerta colgada con un nivel apoyado") },
+    { titulo: "Medimos en tu casa", texto: "Tomamos medidas y comprobamos escuadras y desplomes.", imagen: ia("paso-medir.webp", "Metro y libreta junto a un hueco de pared") },
+    { titulo: "Dibujamos el despiece", texto: "Pieza a pieza, con sus medidas y uniones.", imagen: ia("paso-despiece.webp", "Despiece a lápiz sobre el banco") },
+    { titulo: "Elegimos la madera", texto: "Según dónde va: iroko al sol, pino o roble dentro.", imagen: ia("paso-tablones.webp", "Tablones de iroko marcados") },
+    { titulo: "Cortamos y ensamblamos", texto: "En nuestro banco, con uniones de carpintería.", imagen: ia("paso-corte.webp", "Sierra de mesa con virutas") },
+    { titulo: "Montamos", texto: "Colocamos y ajustamos en tu casa.", imagen: ia("paso-ensamble.webp", "Marco encolado con sargentos") },
+    { titulo: "Repasamos", texto: "Volvemos al mes para ajustar si la madera se ha movido.", imagen: ia("paso-montaje.webp", "Puerta colgada con un nivel apoyado") },
   ],
   garantias: ["Presupuesto por escrito con plazo", "Visita de ajuste al mes", "Cinco años de garantía en ensambles"],
   empresa: {
     historia: ["El taller lo abrió Antonio L. en 1987 en Mairena.", "Hoy lo llevan sus dos hijos con tres oficiales."],
-    imagenes: [ia("formones-detalle.jpg", "Formones ordenados sobre el banco")],
+    imagenes: [ia("formones-detalle.webp", "Formones ordenados sobre el banco")],
     equipo: [
       { nombre: "Antonio L.", cargo: "Fundador" },
       { nombre: "Rafael L.", cargo: "Taller" },
@@ -159,7 +159,7 @@ export default defineSiteConfig({
     ],
   },
   imagenesHero: [ia("hero-banco-cenital.jpg", "Banco de trabajo con una puerta de iroko a medio ensamblar")],
-  galeria: [{ ...ia("virutas-macro.jpg", "Virutas de madera rizadas a contraluz"), titulo: "Virutas de iroko" }],
+  galeria: [{ ...ia("virutas-macro.webp", "Virutas de madera rizadas a contraluz"), titulo: "Virutas de iroko" }],
   preguntas: [
     { pregunta: "¿Puedo ver el taller?", respuesta: "Sí, avísanos antes y te enseñamos la madera." },
     { pregunta: "¿La madera se mueve?", respuesta: "Un poco, sobre todo el primer verano; por eso volvemos a ajustar." },
