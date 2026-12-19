@@ -41,7 +41,7 @@ export default defineSiteConfig({
         "Antes de reparar te decimos qué es y cuánto cuesta. Si hay que cambiar una pieza, la llevamos en la furgoneta.",
       ],
       incluye: ["Localización de la avería", "Medición de aislamiento", "Factura con IVA"],
-      imagenes: [{ src: "/ejemplo/servicio-averias.jpg", alt: "Fila de interruptores automáticos con uno bajado", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-averias.webp", alt: "Fila de interruptores automáticos con uno bajado", origen: "ia" }],
       preguntas: [{ pregunta: "¿Venís de noche?", respuesta: "Sí, las urgencias se atienden las 24 horas." }],
       precioDesde: "desde 45 €", // PRECIO FICTICIO: borrar en la web del cliente
     },
@@ -50,7 +50,7 @@ export default defineSiteConfig({
       descripcion: "Cuadro viejo con fusibles, sin diferencial o que se calienta.",
       contenido: ["Sustituimos el cuadro completo por uno con diferencial y un circuito por uso: alumbrado, enchufes, cocina, baño y aire acondicionado."],
       incluye: ["Cuadro nuevo con diferencial", "Rotulado de circuitos", "Certificado de la instalación"],
-      imagenes: [{ src: "/ejemplo/servicio-cuadro.jpg", alt: "Cuadro eléctrico nuevo con los cables ordenados", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-cuadro.webp", alt: "Cuadro eléctrico nuevo con los cables ordenados", origen: "ia" }],
       preguntas: [],
       precioDesde: "desde 390 €", // PRECIO FICTICIO: borrar en la web del cliente
     },
@@ -59,20 +59,20 @@ export default defineSiteConfig({
       descripcion: "Para dar de alta la luz, cambiar de titular o subir la potencia.",
       contenido: ["Revisamos la instalación, la certificamos y tramitamos el certificado. Si hay que corregir algo, te lo presupuestamos aparte antes de hacerlo."],
       incluye: ["Revisión", "Certificado firmado", "Tramitación"],
-      imagenes: [{ src: "/ejemplo/servicio-boletin.jpg", alt: "Contador digital en una centralización de contadores", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-boletin.webp", alt: "Contador digital en una centralización de contadores", origen: "ia" }],
       preguntas: [],
       precioDesde: "desde 140 €", // PRECIO FICTICIO: borrar en la web del cliente
     },
-    { titulo: "Aumento de potencia", slug: "aumento-de-potencia", descripcion: "Se va la luz de toda la casa al encender varias cosas a la vez.", contenido: [], incluye: [], imagenes: [{ src: "/ejemplo/servicio-potencia.jpg", alt: "Interruptor general en caja precintada", origen: "ia" }], preguntas: [] },
-    { titulo: "Circuito nuevo para horno o termo", slug: "circuito-nuevo", descripcion: "Salta siempre el mismo automático al usar el horno, la placa o el termo.", contenido: [], incluye: [], imagenes: [{ src: "/ejemplo/servicio-circuito.jpg", alt: "Interruptor automático nuevo añadido en un cuadro con su cable", origen: "ia" }], preguntas: [] },
-    { titulo: "Instalaciones en locales", slug: "instalaciones-locales", descripcion: "Un bajo comercial que no pasa la revisión o se queda corto de enchufes.", contenido: [], incluye: [], imagenes: [{ src: "/ejemplo/servicio-local.jpg", alt: "Cuadro de un bajo comercial con diferenciales en fila", origen: "ia" }], preguntas: [] },
+    { titulo: "Aumento de potencia", slug: "aumento-de-potencia", descripcion: "Se va la luz de toda la casa al encender varias cosas a la vez.", contenido: [], incluye: [], imagenes: [{ src: "/ejemplo/servicio-potencia.webp", alt: "Interruptor general en caja precintada", origen: "ia" }], preguntas: [] },
+    { titulo: "Circuito nuevo para horno o termo", slug: "circuito-nuevo", descripcion: "Salta siempre el mismo automático al usar el horno, la placa o el termo.", contenido: [], incluye: [], imagenes: [{ src: "/ejemplo/servicio-circuito.webp", alt: "Interruptor automático nuevo añadido en un cuadro con su cable", origen: "ia" }], preguntas: [] },
+    { titulo: "Instalaciones en locales", slug: "instalaciones-locales", descripcion: "Un bajo comercial que no pasa la revisión o se queda corto de enchufes.", contenido: [], incluye: [], imagenes: [{ src: "/ejemplo/servicio-local.webp", alt: "Cuadro de un bajo comercial con diferenciales en fila", origen: "ia" }], preguntas: [] },
     { titulo: "Instalación en reformas", slug: "instalacion-reformas", descripcion: "Instalación nueva de una cocina, un baño o el piso entero.", contenido: [], incluye: [], imagenes: [], preguntas: [] },
   ],
   trabajos: [
-    { titulo: "Cuadro nuevo en un piso de 1962", slug: "cuadro-ruzafa", descripcion: "Cuadro de fusibles de porcelana sustituido por uno con diferencial y seis circuitos.", ubicacion: "Ruzafa, Valencia", anio: 2025, servicio: "cuadro-electrico", superficie: "85 m²", duracion: "1 día", contenido: ["La vivienda no tenía diferencial. Separamos los circuitos y rotulamos cada uno."], imagenes: [{ src: "/ejemplo/trabajo-cuadro-ruzafa.jpg", alt: "Cuadro eléctrico nuevo instalado", origen: "ia" }], antes: { src: "/ejemplo/antes-cuadro-ruzafa.jpg", alt: "Cuadro antiguo con fusibles de porcelana", origen: "ia" }, testimonio: { autor: "Amparo G.", texto: "Vinieron a las nueve y a las cinco estaba todo hecho y limpio." } },
-    { titulo: "Circuito propio para la inducción", slug: "circuito-paiporta", descripcion: "La placa nueva hacía saltar el automático de la cocina. Circuito propio desde el cuadro.", ubicacion: "Paiporta", anio: 2026, servicio: "circuito-nuevo", duracion: "Medio día", contenido: [], imagenes: [{ src: "/ejemplo/trabajo-circuito-paiporta.jpg", alt: "Cuadro de una vivienda con un circuito nuevo", origen: "ia" }] },
-    { titulo: "Ordenar la instalación de una panadería", slug: "local-catarroja", descripcion: "Cableado suelto recogido en canaleta y cuadro nuevo para los hornos.", ubicacion: "Catarroja", anio: 2025, servicio: "instalaciones-locales", superficie: "60 m²", duracion: "2 días", contenido: [], imagenes: [{ src: "/ejemplo/trabajo-local-catarroja.jpg", alt: "Canaleta y cuadro ordenados en un local", origen: "ia" }], antes: { src: "/ejemplo/antes-local-catarroja.jpg", alt: "Cables sueltos en la pared del local antes del trabajo", origen: "ia" } },
-    { titulo: "Subida a 6,9 kW", slug: "potencia-alfafar", descripcion: "Cambio de la caja general y del interruptor general para la cocina de inducción y el aire.", ubicacion: "Alfafar", anio: 2026, servicio: "aumento-de-potencia", duracion: "Medio día", contenido: [], imagenes: [{ src: "/ejemplo/trabajo-potencia-alfafar.jpg", alt: "Caja general de protección nueva", origen: "ia" }] },
+    { titulo: "Cuadro nuevo en un piso de 1962", slug: "cuadro-ruzafa", descripcion: "Cuadro de fusibles de porcelana sustituido por uno con diferencial y seis circuitos.", ubicacion: "Ruzafa, Valencia", anio: 2025, servicio: "cuadro-electrico", superficie: "85 m²", duracion: "1 día", contenido: ["La vivienda no tenía diferencial. Separamos los circuitos y rotulamos cada uno."], imagenes: [{ src: "/ejemplo/trabajo-cuadro-ruzafa.webp", alt: "Cuadro eléctrico nuevo instalado", origen: "ia" }], antes: { src: "/ejemplo/antes-cuadro-ruzafa.webp", alt: "Cuadro antiguo con fusibles de porcelana", origen: "ia" }, testimonio: { autor: "Amparo G.", texto: "Vinieron a las nueve y a las cinco estaba todo hecho y limpio." } },
+    { titulo: "Circuito propio para la inducción", slug: "circuito-paiporta", descripcion: "La placa nueva hacía saltar el automático de la cocina. Circuito propio desde el cuadro.", ubicacion: "Paiporta", anio: 2026, servicio: "circuito-nuevo", duracion: "Medio día", contenido: [], imagenes: [{ src: "/ejemplo/trabajo-circuito-paiporta.webp", alt: "Cuadro de una vivienda con un circuito nuevo", origen: "ia" }] },
+    { titulo: "Ordenar la instalación de una panadería", slug: "local-catarroja", descripcion: "Cableado suelto recogido en canaleta y cuadro nuevo para los hornos.", ubicacion: "Catarroja", anio: 2025, servicio: "instalaciones-locales", superficie: "60 m²", duracion: "2 días", contenido: [], imagenes: [{ src: "/ejemplo/trabajo-local-catarroja.webp", alt: "Canaleta y cuadro ordenados en un local", origen: "ia" }], antes: { src: "/ejemplo/antes-local-catarroja.webp", alt: "Cables sueltos en la pared del local antes del trabajo", origen: "ia" } },
+    { titulo: "Subida a 6,9 kW", slug: "potencia-alfafar", descripcion: "Cambio de la caja general y del interruptor general para la cocina de inducción y el aire.", ubicacion: "Alfafar", anio: 2026, servicio: "aumento-de-potencia", duracion: "Medio día", contenido: [], imagenes: [{ src: "/ejemplo/trabajo-potencia-alfafar.webp", alt: "Caja general de protección nueva", origen: "ia" }] },
   ],
   valoracion: { media: 4.8, total: 96 },
   resenas: [
@@ -95,12 +95,12 @@ export default defineSiteConfig({
   empresa: {
     historia: ["Empezamos en 2008 en Ruzafa con una furgoneta. Hoy somos cuatro electricistas."],
     imagenes: [
-      { src: "/ejemplo/empresa-almacen.jpg", alt: "Bobinas de cable en el almacén", origen: "ia" },
-      { src: "/ejemplo/empresa-furgoneta-interior.jpg", alt: "Interior de la furgoneta con el material ordenado", origen: "ia" },
+      { src: "/ejemplo/empresa-almacen.webp", alt: "Bobinas de cable en el almacén", origen: "ia" },
+      { src: "/ejemplo/empresa-furgoneta-interior.webp", alt: "Interior de la furgoneta con el material ordenado", origen: "ia" },
     ],
     equipo: [],
   },
-  galeria: [{ src: "/ejemplo/galeria-mecanismos.jpg", alt: "Mecanismos nuevos en una pared lisa", origen: "ia", titulo: "Mecanismos" }],
+  galeria: [{ src: "/ejemplo/galeria-mecanismos.webp", alt: "Mecanismos nuevos en una pared lisa", origen: "ia", titulo: "Mecanismos" }],
   preguntas: [
     { pregunta: "¿Cobráis por venir?", respuesta: "Sí, el desplazamiento. Te lo decimos por teléfono antes de ir." },
     { pregunta: "¿Hacéis factura?", respuesta: "Siempre, con IVA." },

@@ -49,7 +49,7 @@ export default defineSiteConfig({
         "Cambiamos el mecanismo, revisamos el cable hasta la caja y te decimos si ese circuito aguanta lo que conectas.",
       ],
       incluye: ["Mecanismo nuevo", "Revisión del cable", "Consejo sobre la carga"],
-      imagenes: [{ src: "/ejemplo/servicio-enchufe-quemado.jpg", alt: "Enchufe ennegrecido en una pared con papel pintado", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-enchufe-quemado.webp", alt: "Enchufe ennegrecido en una pared con papel pintado", origen: "ia" }],
       preguntas: [{ pregunta: "¿Lo puedo seguir usando?", respuesta: "No. Desconéctalo y baja el interruptor de ese circuito hasta que lo veamos." }],
       mensajeWhatsapp: "Hola, se me ha quemado un enchufe. Ahora os mando una foto.",
     },
@@ -58,25 +58,25 @@ export default defineSiteConfig({
       slug: "salta-el-diferencial",
       descripcion: "Se va la luz de toda la casa y el interruptor no se queda arriba.",
       contenido: ["Mándanos una foto del cuadro con la tapa abierta: así vemos qué interruptor es y qué protecciones tienes."],
-      imagenes: [{ src: "/ejemplo/servicio-diferencial.jpg", alt: "Cuadro con el diferencial bajado", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-diferencial.webp", alt: "Cuadro con el diferencial bajado", origen: "ia" }],
     },
     {
       titulo: "Cuadro antiguo con fusibles",
       slug: "cuadro-antiguo",
       descripcion: "Tu piso aún tiene fusibles o no tiene diferencial.",
-      imagenes: [{ src: "/ejemplo/servicio-cuadro-antiguo.jpg", alt: "Cuadro de fusibles de porcelana en un recibidor", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-cuadro-antiguo.webp", alt: "Cuadro de fusibles de porcelana en un recibidor", origen: "ia" }],
     },
     {
       titulo: "Las luces parpadean",
       slug: "luces-parpadean",
       descripcion: "Parpadean, hacen ruido o se funden muy a menudo.",
-      imagenes: [{ src: "/ejemplo/servicio-luces.jpg", alt: "Lámpara en un techo con moldura", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-luces.webp", alt: "Lámpara en un techo con moldura", origen: "ia" }],
     },
     {
       titulo: "Plafones y lámparas",
       slug: "plafones-y-lamparas",
       descripcion: "Colgar una lámpara o cambiar un plafón que se ha descolgado.",
-      imagenes: [{ src: "/ejemplo/servicio-plafon.jpg", alt: "Plafón descolgado con los cables a la vista", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-plafon.webp", alt: "Plafón descolgado con los cables a la vista", origen: "ia" }],
     },
     {
       // Sin foto a propósito: es el caso «servicio sin foto».
@@ -88,7 +88,7 @@ export default defineSiteConfig({
       titulo: "Boletín eléctrico",
       slug: "boletin-electrico",
       descripcion: "Para dar de alta la luz o cambiar el titular del contrato.",
-      imagenes: [{ src: "/ejemplo/servicio-boletin.jpg", alt: "Contador antiguo en un armario de escalera", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-boletin.webp", alt: "Contador antiguo en un armario de escalera", origen: "ia" }],
     },
   ],
   trabajos: [
@@ -102,8 +102,8 @@ export default defineSiteConfig({
       superficie: "70 m²",
       duracion: "1 día",
       contenido: ["La clienta nos mandó la foto del cuadro un lunes y el miércoles ya estaba cambiado."],
-      imagenes: [{ src: "/ejemplo/trabajo-gracia.jpg", alt: "Cuadro eléctrico nuevo en un recibidor", origen: "ia" }],
-      antes: { src: "/ejemplo/antes-gracia.jpg", alt: "Cuadro antiguo de fusibles en el mismo recibidor", origen: "ia" },
+      imagenes: [{ src: "/ejemplo/trabajo-gracia.webp", alt: "Cuadro eléctrico nuevo en un recibidor", origen: "ia" }],
+      antes: { src: "/ejemplo/antes-gracia.webp", alt: "Cuadro antiguo de fusibles en el mismo recibidor", origen: "ia" },
       testimonio: { autor: "Montse P.", texto: "Con la foto ya me dijeron el precio. Ni un euro más." },
     },
     {
@@ -114,8 +114,8 @@ export default defineSiteConfig({
       anio: 2026,
       servicio: "enchufe-quemado",
       duracion: "1 h",
-      imagenes: [{ src: "/ejemplo/trabajo-eixample.jpg", alt: "Enchufe nuevo en la pared", origen: "ia" }],
-      antes: { src: "/ejemplo/antes-eixample.jpg", alt: "Enchufe quemado antes de cambiarlo", origen: "ia" },
+      imagenes: [{ src: "/ejemplo/trabajo-eixample.webp", alt: "Enchufe nuevo en la pared", origen: "ia" }],
+      antes: { src: "/ejemplo/antes-eixample.webp", alt: "Enchufe quemado antes de cambiarlo", origen: "ia" },
     },
     {
       titulo: "Lámpara en un techo de cuatro metros",
@@ -125,7 +125,7 @@ export default defineSiteConfig({
       anio: 2025,
       servicio: "plafones-y-lamparas",
       duracion: "2 h",
-      imagenes: [{ src: "/ejemplo/trabajo-sants.jpg", alt: "Lámpara nueva colgada de un techo alto", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/trabajo-sants.webp", alt: "Lámpara nueva colgada de un techo alto", origen: "ia" }],
     },
     {
       titulo: "Enchufes nuevos en lugar de regletas",
@@ -135,7 +135,7 @@ export default defineSiteConfig({
       anio: 2025,
       servicio: "enchufe-quemado",
       duracion: "3 h",
-      imagenes: [{ src: "/ejemplo/trabajo-hospitalet.jpg", alt: "Enchufes nuevos en la pared de un salón", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/trabajo-hospitalet.webp", alt: "Enchufes nuevos en la pared de un salón", origen: "ia" }],
     },
   ],
   valoracion: { media: 4.9, total: 138 },
@@ -157,13 +157,13 @@ export default defineSiteConfig({
   garantias: ["Precio orientativo por WhatsApp antes de venir", "Factura con IVA"],
   empresa: {
     historia: ["Somos dos socios que empezamos en 2014 arreglando instalaciones de pisos antiguos en Gràcia."],
-    imagenes: [{ src: "/ejemplo/empresa-mochila.jpg", alt: "Bolsa de herramientas abierta sobre un suelo hidráulico", origen: "ia" }],
+    imagenes: [{ src: "/ejemplo/empresa-mochila.webp", alt: "Bolsa de herramientas abierta sobre un suelo hidráulico", origen: "ia" }],
     equipo: [
       { nombre: "Marc", cargo: "Electricista" },
       { nombre: "Dani", cargo: "Electricista" },
     ],
   },
-  galeria: [{ src: "/ejemplo/galeria-mecanismos.jpg", alt: "Mecanismos nuevos en una pared recién pintada", origen: "ia" }],
+  galeria: [{ src: "/ejemplo/galeria-mecanismos.webp", alt: "Mecanismos nuevos en una pared recién pintada", origen: "ia" }],
   preguntas: [
     { pregunta: "¿Qué foto os mando?", respuesta: "Una del cuadro con la tapa abierta y otra de lo que falla, de cerca y con luz." },
     { pregunta: "¿El precio por WhatsApp es definitivo?", respuesta: "Es orientativo. Lo confirmamos al verlo, antes de empezar." },

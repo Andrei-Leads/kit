@@ -57,8 +57,8 @@ export default defineSiteConfig({
       ],
       incluye: ["Circuitos sobre tu plano", "Cuadro nuevo etiquetado", "Coordinación con los gremios", "Certificado de instalación"],
       imagenes: [
-        { src: "/ejemplo/servicio-reforma-1.jpg", alt: "Rozas abiertas con tubo corrugado en una reforma", origen: "ia" },
-        { src: "/ejemplo/servicio-reforma-2.jpg", alt: "Cuadro de vivienda terminado con la tapa abierta", origen: "ia" },
+        { src: "/ejemplo/servicio-reforma-1.webp", alt: "Rozas abiertas con tubo corrugado en una reforma", origen: "ia" },
+        { src: "/ejemplo/servicio-reforma-2.webp", alt: "Cuadro de vivienda terminado con la tapa abierta", origen: "ia" },
       ],
       preguntas: [{ pregunta: "¿Cuánto dura en un piso?", respuesta: "Entre dos y cuatro semanas para 80–110 m², según la obra." }],
       precioDesde: "desde 4.800 €", // PRECIO FICTICIO: borrar en la web del cliente
@@ -69,7 +69,7 @@ export default defineSiteConfig({
       descripcion: "Luces, persianas y climatización con un pulsador o desde el móvil, montadas en el cuadro.",
       contenido: ["Los módulos van en el cuadro y los pulsadores son los de tu reforma. Te dejamos la configuración documentada."],
       incluye: ["Persianas e iluminación", "Escenas y horarios", "Configuración documentada"],
-      imagenes: [{ src: "/ejemplo/servicio-domotica.jpg", alt: "Módulos de domótica con pilotos encendidos en un cuadro", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-domotica.webp", alt: "Módulos de domótica con pilotos encendidos en un cuadro", origen: "ia" }],
       preguntas: [],
     },
     {
@@ -78,7 +78,7 @@ export default defineSiteConfig({
       descripcion: "Cargador para tu coche eléctrico en el chalet o en el garaje comunitario, legalizado.",
       contenido: ["Comprobamos la potencia, llevamos el circuito hasta la plaza con sus protecciones y legalizamos la instalación."],
       incluye: ["Estudio de potencia", "Circuito y protecciones", "Legalización"],
-      imagenes: [{ src: "/ejemplo/servicio-recarga.jpg", alt: "Punto de recarga en la pared de hormigón de un garaje", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-recarga.webp", alt: "Punto de recarga en la pared de hormigón de un garaje", origen: "ia" }],
       preguntas: [],
       precioDesde: "desde 890 €", // PRECIO FICTICIO: borrar en la web del cliente
     },
@@ -88,7 +88,7 @@ export default defineSiteConfig({
       descripcion: "La instalación eléctrica de tus placas: protecciones, inversor y conexión al cuadro.",
       contenido: [],
       incluye: ["Protecciones de continua y alterna", "Conexión al cuadro"],
-      imagenes: [{ src: "/ejemplo/servicio-autoconsumo.jpg", alt: "Inversor y protecciones de autoconsumo en un trastero", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-autoconsumo.webp", alt: "Inversor y protecciones de autoconsumo en un trastero", origen: "ia" }],
       preguntas: [],
     },
     {
@@ -97,7 +97,7 @@ export default defineSiteConfig({
       descripcion: "Perfiles empotrados, luz indirecta y circuitos regulables pensados con tu interiorista.",
       contenido: [],
       incluye: [],
-      imagenes: [{ src: "/ejemplo/servicio-iluminacion.jpg", alt: "Perfil de luz empotrado encendido en un techo", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/servicio-iluminacion.webp", alt: "Perfil de luz empotrado encendido en un techo", origen: "ia" }],
       preguntas: [],
     },
     {
@@ -112,18 +112,18 @@ export default defineSiteConfig({
     },
   ],
   imagenesHero: [
-    { src: "/ejemplo/hero-peine-cobre.jpg", alt: "Peine de cobre y magnetotérmicos etiquetados en un cuadro nuevo", origen: "ia" },
-    { src: "/ejemplo/hero-manos-cableado.jpg", alt: "Manos ordenando conductores en una caja de registro", origen: "ia" },
-    { src: "/ejemplo/hero-mecanismo.jpg", alt: "Interruptor de latón sobre una pared de yeso", origen: "ia" },
+    { src: "/ejemplo/hero-peine-cobre.webp", alt: "Peine de cobre y magnetotérmicos etiquetados en un cuadro nuevo", origen: "ia" },
+    { src: "/ejemplo/hero-manos-cableado.webp", alt: "Manos ordenando conductores en una caja de registro", origen: "ia" },
+    { src: "/ejemplo/hero-mecanismo.webp", alt: "Interruptor de latón sobre una pared de yeso", origen: "ia" },
     // [3] = respaldo del pano mientras no haya vídeo: el póster esperado de videoPano.
-    { src: "/ejemplo/pano-poster.jpg", alt: "Fila de interruptores de un cuadro eléctrico en penumbra", origen: "ia" },
+    { src: "/ejemplo/pano-poster.webp", alt: "Fila de interruptores de un cuadro eléctrico en penumbra", origen: "ia" },
   ],
   // Vídeo del pano: aún no hay clip. Cuando llegue, poner pano.mp4 (H.264, 720p, 8 s,
   // 1–3 MB), opcionalmente pano.av1.mp4, y descomentar. Sin él, el pano usa imagenesHero[3].
   // videoPano: {
   //   src: "/ejemplo/pano.mp4",
   //   srcAv1: "/ejemplo/pano.av1.mp4",
-  //   poster: { src: "/ejemplo/pano-poster.jpg", alt: "Fila de interruptores de un cuadro eléctrico en penumbra", origen: "ia" },
+  //   poster: { src: "/ejemplo/pano-poster.webp", alt: "Fila de interruptores de un cuadro eléctrico en penumbra", origen: "ia" },
   // },
   trabajos: [
     {
@@ -137,8 +137,8 @@ export default defineSiteConfig({
       duracion: "3 semanas",
       precio: "entre 6.500 y 7.500 €", // PRECIO FICTICIO: borrar en la web del cliente
       contenido: ["Respetamos las molduras del pasillo: el cuadro va empotrado en un tabique nuevo."],
-      imagenes: [{ src: "/ejemplo/trabajo-ruzafa.jpg", alt: "Cuadro nuevo empotrado en el pasillo de un piso antiguo", origen: "ia" }],
-      antes: { src: "/ejemplo/antes-ruzafa.jpg", alt: "Cuadro antiguo de fusibles antes de la reforma", origen: "ia" },
+      imagenes: [{ src: "/ejemplo/trabajo-ruzafa.webp", alt: "Cuadro nuevo empotrado en el pasillo de un piso antiguo", origen: "ia" }],
+      antes: { src: "/ejemplo/antes-ruzafa.webp", alt: "Cuadro antiguo de fusibles antes de la reforma", origen: "ia" },
       testimonio: { autor: "Clara M.", texto: "Nos enseñaron el cuadro circuito a circuito antes de cerrar las paredes. Ni un día de retraso." },
     },
     {
@@ -151,7 +151,7 @@ export default defineSiteConfig({
       superficie: "180 m²",
       duracion: "6 días",
       contenido: [],
-      imagenes: [{ src: "/ejemplo/trabajo-domotica-rocafort.jpg", alt: "Pulsadores retroiluminados en la pared de un salón", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/trabajo-domotica-rocafort.webp", alt: "Pulsadores retroiluminados en la pared de un salón", origen: "ia" }],
     },
     {
       titulo: "Recarga en un chalet de L'Eliana",
@@ -162,7 +162,7 @@ export default defineSiteConfig({
       servicio: "punto-de-recarga",
       duracion: "1 día",
       contenido: [],
-      imagenes: [{ src: "/ejemplo/trabajo-recarga-leliana.jpg", alt: "Punto de recarga con canalización en un garaje", origen: "ia" }],
+      imagenes: [{ src: "/ejemplo/trabajo-recarga-leliana.webp", alt: "Punto de recarga con canalización en un garaje", origen: "ia" }],
     },
     {
       titulo: "Autoconsumo en una casa de Bétera",
@@ -174,9 +174,9 @@ export default defineSiteConfig({
       duracion: "2 días",
       contenido: [],
       imagenes: [
-        { src: "/ejemplo/trabajo-autoconsumo-betera.jpg", alt: "Protecciones de autoconsumo montadas y etiquetadas", origen: "ia" },
+        { src: "/ejemplo/trabajo-autoconsumo-betera.webp", alt: "Protecciones de autoconsumo montadas y etiquetadas", origen: "ia" },
       ],
-      antes: { src: "/ejemplo/antes-autoconsumo-betera.jpg", alt: "Pared del trastero antes de montar las protecciones", origen: "ia" },
+      antes: { src: "/ejemplo/antes-autoconsumo-betera.webp", alt: "Pared del trastero antes de montar las protecciones", origen: "ia" },
     },
   ],
   valoracion: { media: 4.9, total: 61 },
@@ -214,8 +214,8 @@ export default defineSiteConfig({
       "Empezamos en 2008 con la instalación eléctrica de reformas en el centro de Valencia. Hoy somos ocho instaladores y una oficina técnica que prepara cada presupuesto sobre el plano.",
     ],
     imagenes: [
-      { src: "/ejemplo/empresa-taller.jpg", alt: "Banco de trabajo con un cuadro a medio montar", origen: "ia" },
-      { src: "/ejemplo/empresa-herramientas.jpg", alt: "Herramientas aisladas ordenadas en una maleta", origen: "ia" },
+      { src: "/ejemplo/empresa-taller.webp", alt: "Banco de trabajo con un cuadro a medio montar", origen: "ia" },
+      { src: "/ejemplo/empresa-herramientas.webp", alt: "Herramientas aisladas ordenadas en una maleta", origen: "ia" },
     ],
     equipo: [
       { nombre: "Andreu", cargo: "Dirección técnica" },
