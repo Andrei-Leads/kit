@@ -131,6 +131,14 @@ async function capturar(browser, url, { ancho, alto, escala, movil }) {
     reducedMotion: "reduce",
     locale: "es-ES",
   });
+  // Sin el aviso de cookies de core (≥ 0.9.0) tapando la página: se guarda una
+  // elección («rechazar») antes de cargar, así el mapa sale como recuadro.
+  await ctx.addInitScript(() => {
+    window.localStorage.setItem(
+      "consentimiento-cookies",
+      JSON.stringify({ google: false, fecha: new Date().toISOString() }),
+    );
+  });
   const page = await ctx.newPage();
   await page.goto(url, { waitUntil: "networkidle" });
   await recorrer(page);

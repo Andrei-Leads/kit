@@ -1,6 +1,6 @@
 # Fotos de ejemplo · tienda-1 «Almacén»
 
-Por ahora **todas son relleno gris** (rayado con el nombre del archivo y la proporción), generadas con Pillow. Sustituirlas = reemplazar el archivo con el mismo nombre. Los ids `IMG-xx` son los de la spec (`material/referencias/recambioscerda/ESPEC.md` §7).
+**21 fotos generadas con IA (ChatGPT, oct-2026; originales en Google Drive, carpeta «ChatGPT»)**, recortadas al tamaño de cada hueco (10/12/2026): `hero-bodegon-1/2`, `composicion`, `fachada`, `almacen`, `mostrador`, `proceso-1…4`, `portada-*` y los 8 `tile-*`. **El resto sigue siendo relleno gris** (rayado con el nombre del archivo y la proporción, generado con Pillow): `familia-*` (claras), `familia-*-contexto` y `sub-*`. Sustituirlas = reemplazar el archivo con el mismo nombre. Los ids `IMG-xx` son los de la spec (`material/referencias/recambioscerda/ESPEC.md` §7).
 
 Reglas para las definitivas:
 - Producto y espacios reales en apariencia; luz de almacén o de estudio suave, sin efectos.
