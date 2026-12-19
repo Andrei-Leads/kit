@@ -34,10 +34,11 @@ Si la ejecución automática falla, se abre una issue «Salud del workflow: fall
 
 ### A. Proyecto de prueba en Vercel
 
-1. En Vercel, crea un proyecto vacío llamado `salud-workflow` (sin conectar ningún repo: *Add New → Project* y despliega cualquier cosa, o `vercel link` desde una carpeta vacía).
-2. En ese proyecto, *Settings → Environment Variables*: `NPM_RC` con el mismo contenido que en las webs de clientes (§8 de `AGENTS.md`).
-3. Apunta dos valores de *Settings → General*: **Project ID** y el **Team ID** (en *Team Settings → General*; si usas la cuenta personal, el ID de usuario).
-4. Crea un token en *Account Settings → Tokens*: nombre `GitHub Actions — salud-workflow`, caducidad 1 año. Guárdalo en Bitwarden.
+1. Proyecto `salud-workflow` (creado por Claude el 19/12/2026 en el equipo de Vercel; Node 22, protección de Vercel solo en *previews*, así que la URL de producción es pública: datos ficticios y `noindex`).
+   - **Project ID:** `prj_auRInaiUH2k9nZhnd0EcGwDFmtb3`
+   - **Team ID:** `team_2TdXJ2wOCfLnUEzp3XaOjPFL`
+2. En ese proyecto, *Settings → Environment Variables*: `NPM_RC` con el mismo contenido que en las webs de clientes (§8 de `AGENTS.md`), en *Production*.
+3. Crea un token en *Account Settings → Tokens*: nombre `GitHub Actions — salud-workflow`, alcance el equipo, caducidad 1 año. Guárdalo en Bitwarden.
 
 ### B. Token de GitHub para crear repos
 
@@ -51,9 +52,9 @@ GitHub → `kit` → *Settings → Secrets and variables → Actions → New rep
 |---|---|
 | `SALUD_GH_TOKEN` | El token del paso B |
 | `NPM_READ_TOKEN` | El token `ghp_…` de solo lectura que va en `NPM_RC` de Vercel (Bitwarden) |
-| `VERCEL_TOKEN` | El token del paso A.4 |
-| `VERCEL_ORG_ID` | El Team ID del paso A.3 |
-| `VERCEL_PROJECT_ID` | El Project ID del paso A.3 |
+| `VERCEL_TOKEN` | El token del paso A.3 |
+| `VERCEL_ORG_ID` | `team_2TdXJ2wOCfLnUEzp3XaOjPFL` |
+| `VERCEL_PROJECT_ID` | `prj_auRInaiUH2k9nZhnd0EcGwDFmtb3` |
 | `SUPABASE_URL` | `https://drhqambskwkogfgnntiq.supabase.co` |
 | `SUPABASE_PUBLISHABLE_KEY` | La clave publicable de Supabase (*Project Settings → API Keys*); es pública, no la secreta |
 
