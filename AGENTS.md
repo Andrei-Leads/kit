@@ -409,6 +409,7 @@ Contrato **0.3.0** (+ `seo.indexar` y `contacto.horario` estructurado en 0.4.0; 
 | `docs/nuevo-cliente.md` | Listo (probado con `web-metalicas-ejemplo`, 13/10/2026) | Se crea la web de un cliente a partir de un template y se despliega |
 | `docs/actualizar-cliente.md` | Listo (probado con `web-metalicas-ejemplo` 0.3.0 → 0.4.0, 14/10/2026) | Se lleva una versión nueva de core a una web ya entregada |
 | `docs/cambio-de-plan.md` | Básico publicado en core 0.5.0 (16/10/2026); Pro provisional (core 0.6.0) | Un cliente pasa de plan Básico a Pro (analítica con consentimiento) o al revés. El agente pregunta los datos y hace el cambio en `site.config` |
+| `docs/salud-workflow.md` | Listo (19/12/2026; falta configurar secretos) | Se quiere saber si el workflow lead → web en Vercel funciona (Action diaria «Salud del workflow») o falla esa comprobación |
 
 Si Ysst pide un proceso cuyo documento aún no existe, guíale con lo que hay en este archivo y propón escribir el documento cuando el proceso funcione.
 
