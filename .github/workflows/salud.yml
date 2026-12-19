@@ -1,0 +1,171 @@
+# Comprobación de salud del workflow «lead → web en Vercel».
+# Hace lo mismo que una web real (copia un template fuera del monorepo, instala core
+# desde GitHub Packages, compila y despliega en Vercel) con los datos ficticios del template.
+# Se lanza sola de lunes a viernes antes de las llamadas y a mano con «Run workflow».
+# Si algo falla, abre (o comenta) una issue asignada a DreiSup: llega por email.
+# Proceso y configuración: docs/salud-workflow.md
+name: Salud del workflow
+
+on:
+  schedule:
+    # 13:00 UTC = 14:00 en Valencia en invierno (15:00 en verano). GitHub puede retrasarlo unos minutos.
+    - cron: "0 13 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      template:
+        description: "Template que se prueba (ruta dentro de templates/)"
+        default: "carpinteria-madera/carpinteria-madera-4"
+        required: true
+
+concurrency: salud-workflow
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  TEMPLATE: ${{ inputs.template || 'carpinteria-madera/carpinteria-madera-4' }}
+  ORG: Andrei-Leads
+  VERCEL_CLI: vercel@68.6.0
+
+jobs:
+  salud:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: pnpm/action-setup@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: "1. Secretos configurados"
+        env:
+          SALUD_GH_TOKEN: ${{ secrets.SALUD_GH_TOKEN }}
+          NPM_READ_TOKEN: ${{ secrets.NPM_READ_TOKEN }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          falta=0
+          for v in SALUD_GH_TOKEN NPM_READ_TOKEN VERCEL_TOKEN VERCEL_ORG_ID VERCEL_PROJECT_ID SUPABASE_URL SUPABASE_PUBLISHABLE_KEY; do
+            if [ -z "${!v}" ]; then echo "::error::Falta el secreto $v (docs/salud-workflow.md)"; falta=1; fi
+          done
+          exit $falta
+
+      # Avisa si un token caduca en menos de 14 días (cabecera que GitHub manda con los tokens que caducan).
+      - name: "2. Token de GitHub: puede crear repos en Andrei-Leads"
+        env:
+          TOKEN: ${{ secrets.SALUD_GH_TOKEN }}
+        run: |
+          cab=$(mktemp)
+          codigo=$(curl -sS -o /dev/null -D "$cab" -w '%{http_code}' -H "Authorization: Bearer $TOKEN" https://api.github.com/user)
+          [ "$codigo" = 200 ] || { echo "::error::El token de GitHub no vale (HTTP $codigo): caducado o revocado"; exit 1; }
+          scopes=$(grep -i '^x-oauth-scopes:' "$cab" | cut -d: -f2- | tr -d '\r ')
+          echo "Permisos: $scopes"
+          echo ",$scopes," | grep -q ',repo,' || { echo "::error::El token de GitHub no tiene el permiso 'repo' (crear repos privados)"; exit 1; }
+          rol=$(curl -sS -H "Authorization: Bearer $TOKEN" "https://api.github.com/orgs/$ORG/memberships/$(curl -sS -H "Authorization: Bearer $TOKEN" https://api.github.com/user | jq -r .login)" | jq -r .role)
+          echo "Rol en $ORG: $rol"
+          [ "$rol" = admin ] || { echo "::error::El token no es de un admin de $ORG: no podrá crear repos"; exit 1; }
+          caduca=$(grep -i '^github-authentication-token-expiration:' "$cab" | cut -d: -f2- | tr -d '\r' | xargs || true)
+          if [ -n "$caduca" ]; then
+            dias=$(( ( $(date -d "$caduca" +%s) - $(date +%s) ) / 86400 ))
+            echo "Caduca: $caduca ($dias días)"
+            [ "$dias" -ge 14 ] || { echo "::error::El token de GitHub caduca en $dias días: renuévalo"; exit 1; }
+          fi
+
+      - name: "3. Token de lectura de core (el de NPM_RC en Vercel)"
+        env:
+          TOKEN: ${{ secrets.NPM_READ_TOKEN }}
+        run: |
+          cab=$(mktemp)
+          codigo=$(curl -sS -o meta.json -D "$cab" -w '%{http_code}' -H "Authorization: Bearer $TOKEN" https://npm.pkg.github.com/@andrei-leads%2fcore)
+          [ "$codigo" = 200 ] || { echo "::error::El token de lectura no descarga @andrei-leads/core (HTTP $codigo)"; exit 1; }
+          version=$(jq -r '."dist-tags".latest' meta.json)
+          echo "Última versión publicada de core: $version"
+          echo "CORE_VERSION=$version" >> "$GITHUB_ENV"
+          caduca=$(curl -sS -o /dev/null -D - -H "Authorization: Bearer $TOKEN" https://api.github.com/user | grep -i '^github-authentication-token-expiration:' | cut -d: -f2- | tr -d '\r' | xargs || true)
+          if [ -n "$caduca" ]; then
+            dias=$(( ( $(date -d "$caduca" +%s) - $(date +%s) ) / 86400 ))
+            echo "Caduca: $caduca ($dias días)"
+            [ "$dias" -ge 14 ] || { echo "::error::El token de lectura de core caduca en $dias días: renuévalo aquí y en NPM_RC de Vercel"; exit 1; }
+          fi
+
+      - name: "4. Supabase responde (no está pausado)"
+        env:
+          URL: ${{ secrets.SUPABASE_URL }}
+          KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          codigo=$(curl -sS -o /dev/null -w '%{http_code}' -H "apikey: $KEY" "$URL/auth/v1/health")
+          [ "$codigo" = 200 ] || { echo "::error::Supabase no responde (HTTP $codigo): ¿proyecto pausado?"; exit 1; }
+
+      - name: "5. Copiar el template como una web de cliente"
+        run: |
+          [ -d "templates/$TEMPLATE" ] || { echo "::error::No existe templates/$TEMPLATE"; exit 1; }
+          WEB="$RUNNER_TEMP/web-salud"
+          echo "WEB=$WEB" >> "$GITHUB_ENV"
+          cp -r "templates/$TEMPLATE" "$WEB"
+          rm -rf "$WEB/node_modules" "$WEB/.next"
+          sed -i "s/\"workspace:[^\"]*\"/\"^$CORE_VERSION\"/" "$WEB/package.json"
+          sed -i 's/"name": "[^"]*"/"name": "web-salud"/' "$WEB/package.json"
+          echo "@andrei-leads:registry=https://npm.pkg.github.com" > "$WEB/.npmrc"
+          grep -n '@andrei-leads/core' "$WEB/package.json"
+
+      - name: "6. Instalar y compilar"
+        working-directory: ${{ env.WEB }}
+        env:
+          NPM_READ_TOKEN: ${{ secrets.NPM_READ_TOKEN }}
+        run: |
+          # El token va en el ~/.npmrc del runner, nunca en el .npmrc de la web (igual que en el PC).
+          echo "//npm.pkg.github.com/:_authToken=${NPM_READ_TOKEN}" > ~/.npmrc
+          pnpm install --no-frozen-lockfile
+          pnpm build
+
+      - name: "7. Desplegar en Vercel (proyecto de prueba)"
+        working-directory: ${{ env.WEB }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          rm -rf node_modules .next
+          # Build remoto en Vercel: comprueba también NPM_RC del proyecto de prueba, como en una web real.
+          url=$(npx --yes "$VERCEL_CLI" deploy --prod --yes --token "$VERCEL_TOKEN")
+          echo "Desplegado: $url"
+          echo "URL_DESPLIEGUE=$url" >> "$GITHUB_ENV"
+
+      - name: "8. La web responde y no se indexa"
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          # El dominio fijo de producción del proyecto (las URL de cada despliegue llevan protección).
+          equipo=""; case "$VERCEL_ORG_ID" in team_*) equipo="?teamId=$VERCEL_ORG_ID";; esac
+          dominio=$(curl -sS -H "Authorization: Bearer $VERCEL_TOKEN" "https://api.vercel.com/v9/projects/$VERCEL_PROJECT_ID$equipo" | jq -r '.targets.production.alias[0] // empty')
+          [ -n "$dominio" ] || { echo "::error::No encuentro el dominio de producción del proyecto de prueba"; exit 1; }
+          echo "Dominio: https://$dominio"
+          for ruta in / /servicios /contacto; do
+            codigo=$(curl -sS -o pagina.html -w '%{http_code}' "https://$dominio$ruta")
+            [ "$codigo" = 200 ] || { echo "::error::https://$dominio$ruta da HTTP $codigo"; exit 1; }
+            grep -qi 'noindex' pagina.html || { echo "::error::$ruta no lleva noindex"; exit 1; }
+            echo "$ruta OK"
+          done
+
+      - name: Avisar del fallo
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo="Salud del workflow: fallo"
+          cuerpo="La comprobación de hoy ha fallado: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Mira qué paso está en rojo y sigue docs/salud-workflow.md."
+          num=$(gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq ".[] | select(.title == \"$titulo\") | .number" | head -1)
+          if [ -n "$num" ]; then
+            gh api "repos/${{ github.repository }}/issues/$num/comments" -f body="$cuerpo"
+          else
+            gh api "repos/${{ github.repository }}/issues" -f title="$titulo" -f body="$cuerpo" -f "assignees[]=DreiSup"
+          fi
