@@ -34,7 +34,7 @@
 
 ### Huecos ya conocidos (anotados en `AGENTS.md` y en la lista de Ysst)
 
-- **«Falso 404»:** un slug inexistente devuelve 200 en la primera visita y 404 en las siguientes (prerender parcial de Next 16).
+- ~~**«Falso 404»:** un slug inexistente devuelve 200 en la primera visita y 404 en las siguientes (prerender parcial de Next 16).~~ Resuelto el 16/10/2026 con `ensureStatic = "navigation"` (`AGENTS.md` §7 y §11). Comprobado el 21/12/2026 en los 37 templates con `next build` + `next start` recién arrancado: `/servicios/no-existe`, `/trabajos/no-existe` y `/no-existe` dan 404 desde la primera petición.
 - **Analítica y consentimiento:** core 0.5.0 (Básico) y 0.6.0 (Pro). Falta confirmar los límites y el coste de Vercel Web Analytics.
 - **Logo:** `negocio.logo.formato`, para la variante «solo logo» con nombres muy largos.
 - **Vercel Pro y repos privados** antes del primer cliente real.
