@@ -10,9 +10,9 @@ Una comprobación automática que hace, con datos ficticios, lo mismo que haremo
 
 ## Cuándo se ejecuta
 
-- **Sola:** de lunes a viernes a las 14:00 (hora de Valencia en invierno; 15:00 en verano).
+- **Sola:** cada día a las 14:30 (hora de España). La lanza el vigilante del repo `prospeccion` (`health/README.md` allí), no el reloj de GitHub, que llegaba entre 6 y 8 horas tarde.
 - **A mano:** GitHub → repo `kit` → *Actions* → «Salud del workflow» → *Run workflow*. Se puede elegir otro template. Tarda unos 5 minutos.
-- Coste: unos 5 minutos de Actions por ejecución, ~110 minutos al mes de los 2.000 gratis del plan Free.
+- Coste: unos 5 minutos de Actions por ejecución, ~150 minutos al mes (el doble el día que falla y se reintenta) de los 2.000 gratis del plan Free.
 
 ## Qué comprueba (cada paso es una fila en Actions)
 
@@ -26,7 +26,7 @@ Una comprobación automática que hace, con datos ficticios, lo mismo que haremo
 | 7. Desplegar en Vercel | Token de Vercel caducado, límite del plan o fallo del build en Vercel | Mirar el log del paso |
 | 8. La web responde | La web no carga o ha perdido el `noindex` | Mirar el despliegue en Vercel |
 
-Si la ejecución automática falla, se abre una issue «Salud del workflow: fallo» asignada a DreiSup (te llega por email). Si ya hay una abierta, se añade un comentario. Ciérrala cuando esté arreglado.
+Si falla dos veces seguidas, el vigilante avisa en Slack con el paso que falló. Ya no se abre una issue (Ysst, 27/12/2026: avisos en Slack, no por correo).
 
 **No comprueba** la descarga de fotos desde tu PC: solo funciona con el PC encendido.
 
