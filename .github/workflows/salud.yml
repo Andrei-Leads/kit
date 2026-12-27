@@ -1,15 +1,12 @@
 # Comprobación de salud del workflow «lead → web en Vercel».
 # Hace lo mismo que una web real (copia un template fuera del monorepo, instala core
 # desde GitHub Packages, compila y despliega en Vercel) con los datos ficticios del template.
-# Se lanza sola de lunes a viernes antes de las llamadas y a mano con «Run workflow».
-# Si algo falla, abre (o comenta) una issue asignada a DreiSup: llega por email.
+# La lanza cada día a las 14:30 (hora de España) el vigilante de `prospeccion`, que avisa en
+# Slack si falla. A mano: «Run workflow».
 # Proceso y configuración: docs/salud-workflow.md
 name: Salud del workflow
 
 on:
-  schedule:
-    # 13:00 UTC = 14:00 en Valencia en invierno (15:00 en verano). GitHub puede retrasarlo unos minutos.
-    - cron: "0 13 * * 1-5"
   workflow_dispatch:
     inputs:
       template:
@@ -21,7 +18,6 @@ concurrency: salud-workflow
 
 permissions:
   contents: read
-  issues: write
 
 env:
   TEMPLATE: ${{ inputs.template || 'carpinteria-madera/carpinteria-madera-4' }}
@@ -155,17 +151,3 @@ jobs:
             grep -qi 'noindex' pagina.html || { echo "::error::$ruta no lleva noindex"; exit 1; }
             echo "$ruta OK"
           done
-
-      - name: Avisar del fallo
-        if: failure() && github.event_name == 'schedule'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          titulo="Salud del workflow: fallo"
-          cuerpo="La comprobación de hoy ha fallado: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Mira qué paso está en rojo y sigue docs/salud-workflow.md."
-          num=$(gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq ".[] | select(.title == \"$titulo\") | .number" | head -1)
-          if [ -n "$num" ]; then
-            gh api "repos/${{ github.repository }}/issues/$num/comments" -f body="$cuerpo"
-          else
-            gh api "repos/${{ github.repository }}/issues" -f title="$titulo" -f body="$cuerpo" -f "assignees[]=DreiSup"
-          fi
